@@ -66,6 +66,13 @@ describe("CardPhotos", () => {
 describe("RoseCard", () => {
   const rose = roses.find((r) => r.id === "about-face")!;
 
+  it("marks only roses without a confirmed HelpMeFind match as not mapped", () => {
+    const { rerender } = render(<RoseCard rose={{ ...rose, hmf: { id: null, url: null, match_confidence: "none" } }} />);
+    expect(screen.getByText("Not mapped")).toBeTruthy();
+    rerender(<RoseCard rose={{ ...rose, hmf: { id: "1", url: null, match_confidence: "manual" } }} />);
+    expect(screen.queryByText("Not mapped")).toBeNull();
+  });
+
   it("renders a grid card with meta, awards and price", () => {
     render(<RoseCard rose={{ ...rose, is_new: true, awards: [{ name: "AARS", year: 2004 }] }} />);
     expect(screen.getByRole("link").getAttribute("href")).toBe("/rose/about-face");

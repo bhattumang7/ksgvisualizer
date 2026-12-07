@@ -111,7 +111,7 @@ describe("rose page", () => {
     expect(f.Habit).toBeUndefined();
     expect(f.Parentage).toBeUndefined();
     expect(screen.getByText("NEW")).toBeTruthy();
-    expect(screen.getByText(/hasn't been matched/)).toBeTruthy();
+    expect(screen.getByText(/couldn't match this rose/)).toBeTruthy();
     expect(screen.getByText(/page 30\./)).toBeTruthy();
   });
 

@@ -102,6 +102,9 @@ export function Catalogue({ roses, breeders, pageSize: defaultSize }: Readonly<{
     // eslint-disable-next-line react-hooks/exhaustive-deps -- `filters` is rebuilt from `p` each render
   }, [roses, index, breeders, p]);
 
+  // Roses we couldn't map, within the other filters: shown as its own category above the results.
+  const unmapped = applyFilters(roses, index, { ...filters, hmf: "unmatched" }).length;
+
   const change = (patch: Partial<Filters>) => {
     const next: Record<string, unknown> = { page: null };
     for (const [field, value] of Object.entries(patch)) {
@@ -121,7 +124,7 @@ export function Catalogue({ roses, breeders, pageSize: defaultSize }: Readonly<{
     ...(filters.fragrant ? [{ key: "fragrant", label: "Fragrant", clear: () => change({ fragrant: false }) }] : []),
     ...(filters.isNew ? [{ key: "new", label: "New", clear: () => change({ isNew: false }) }] : []),
     ...(filters.awards ? [{ key: "awards", label: "Has awards", clear: () => change({ awards: false }) }] : []),
-    ...(filters.hmf === "all" ? [] : [{ key: "hmf", label: filters.hmf === "matched" ? "On HelpMeFind" : "Not on HelpMeFind", clear: () => change({ hmf: "all" }) }]),
+    ...(filters.hmf === "all" ? [] : [{ key: "hmf", label: filters.hmf === "matched" ? "Mapped to HelpMeFind" : "Not mapped to HelpMeFind", clear: () => change({ hmf: "all" }) }]),
     ...(filters.yearFrom !== null || filters.yearTo !== null ? [{ key: "year", label: `Year ${filters.yearFrom ?? "…"}–${filters.yearTo ?? "…"}`, clear: () => change({ yearFrom: null, yearTo: null }) }] : []),
     ...(filters.priceMin !== null || filters.priceMax !== null ? [{ key: "price", label: `₹${filters.priceMin ?? "…"}–${filters.priceMax ?? "…"}`, clear: () => change({ priceMin: null, priceMax: null }) }] : []),
   ];
@@ -210,6 +213,17 @@ export function Catalogue({ roses, breeders, pageSize: defaultSize }: Readonly<{
               </fieldset>
             </div>
           </div>
+
+          {(unmapped > 0 || filters.hmf === "unmatched") && (
+            <button
+              type="button"
+              aria-pressed={filters.hmf === "unmatched"}
+              onClick={() => change({ hmf: filters.hmf === "unmatched" ? "all" : "unmatched" })}
+              className={`mt-3 rounded-lg border border-dashed px-3 py-2 text-left text-sm ${filters.hmf === "unmatched" ? "border-accent bg-accent-soft text-accent" : "border-border bg-card"}`}
+            >
+              Not mapped to HelpMeFind ({unmapped})
+            </button>
+          )}
 
           {chips.length > 0 && (
             <ul className="mt-3 flex flex-wrap gap-2">

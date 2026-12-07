@@ -153,13 +153,13 @@ describe("Catalogue", () => {
     for (const part of ["indian=true", "fragrant=true", "new=true", "awards=true", "from=1990", "to=2000", "pmin=100", "pmax=200", "hmf=matched", "country=FR", "colour=red", "breeder=meilland"]) {
       expect(q).toContain(part);
     }
-    for (const name of ["Indian-bred", "Fragrant", "New", "Has awards", "On HelpMeFind", "Year 1990–2000", "₹100–200", "France", "Red"]) {
+    for (const name of ["Indian-bred", "Fragrant", "New", "Has awards", "Mapped to HelpMeFind", "Year 1990–2000", "₹100–200", "France", "Red"]) {
       expect(screen.getByRole("button", { name: `Remove filter ${name}` })).toBeTruthy();
     }
     fireEvent.click(screen.getByRole("button", { name: /^Remove filter Meilland/ }));
     fireEvent.click(screen.getByRole("button", { name: "Remove filter Year 1990–2000" }));
     fireEvent.click(screen.getByRole("button", { name: "Remove filter ₹100–200" }));
-    fireEvent.click(screen.getByRole("button", { name: "Remove filter On HelpMeFind" }));
+    fireEvent.click(screen.getByRole("button", { name: "Remove filter Mapped to HelpMeFind" }));
     for (const name of ["Indian-bred", "Fragrant", "New", "Has awards", "France", "Red"]) {
       fireEvent.click(screen.getByRole("button", { name: `Remove filter ${name}` }));
     }
@@ -176,13 +176,24 @@ describe("Catalogue", () => {
     setup("?from=1990&pmax=300&hmf=unmatched");
     expect(screen.getByRole("button", { name: "Remove filter Year 1990–…" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Remove filter ₹…–300" })).toBeTruthy();
-    expect(screen.getByRole("button", { name: "Remove filter Not on HelpMeFind" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Remove filter Not mapped to HelpMeFind" })).toBeTruthy();
   });
 
   it("labels open-ended ranges the other way round", () => {
     setup("?to=2000&pmin=50");
     expect(screen.getByRole("button", { name: "Remove filter Year …–2000" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Remove filter ₹50–…" })).toBeTruthy();
+  });
+
+  it("surfaces the unmapped roses as their own category", async () => {
+    const url = setup();
+    const toggle = screen.getByRole("button", { name: /^Not mapped to HelpMeFind \(\d+\)$/ });
+    expect(toggle.getAttribute("aria-pressed")).toBe("false");
+    fireEvent.click(toggle);
+    await urlIs(url, "?hmf=unmatched");
+    expect(within(results()).getByText(`${toggle.textContent!.match(/\d+/)![0]} roses`)).toBeTruthy();
+    fireEvent.click(toggle);
+    await urlIs(url, "");
   });
 
   it("shows an empty state that clears all filters", async () => {

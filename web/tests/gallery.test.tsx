@@ -10,7 +10,7 @@ const hp = (n: number, credit: string | null = "Zed", creditUrl: string | null =
 describe("HmfGallery", () => {
   it("explains an unmatched rose", () => {
     render(<HmfGallery hmfId={null} hmfUrl={null} name="Rosa" stored={null} />);
-    expect(screen.getByText(/hasn't been matched/)).toBeTruthy();
+    expect(screen.getByText(/couldn't match this rose/)).toBeTruthy();
   });
 
   it("links a rose matched by url only to HelpMeFind", () => {

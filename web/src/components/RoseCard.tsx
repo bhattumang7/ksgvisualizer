@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { CatalogueRose } from "@/lib/catalogue";
+import { isHmfVerified, type CatalogueRose } from "@/lib/catalogue";
 import { CardPhotos } from "./CardPhotos";
 import { ColourSwatch } from "./ColourSwatch";
 
@@ -19,6 +19,7 @@ export function RoseCard({ rose, list = false }: Readonly<{ rose: CatalogueRose;
         <div className="flex flex-wrap items-center gap-1.5 text-xs text-muted">
           <span>{rose.class}</span>
           {rose.is_new && <span className="rounded bg-accent px-1.5 py-0.5 font-medium text-accent-fg">NEW</span>}
+          {!isHmfVerified(rose.hmf) && <span className="rounded border border-dashed border-border px-1.5 py-0.5">Not mapped</span>}
           {rose.awards.length > 0 && (
             <span className="rounded bg-accent-soft px-1.5 py-0.5 font-medium text-accent">
               {rose.awards.map((a) => a.name).join(", ")}

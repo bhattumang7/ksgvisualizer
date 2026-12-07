@@ -14,7 +14,7 @@
 ## Features
 
 - Grid and list views with image cards, lazy-loaded images and pagination. Changing a filter resets to page 1.
-- **Filters** (from KSG data plus the breeder map): section/class (Hybrid Tea, Floribunda, Miniature, Climber, Shrub, Polyantha), colour group, breeder, breeder country, Indian-bred, year range, decade, fragrance, price range, new this season, has awards, and HMF match status.
+- **Filters** (from KSG data plus the breeder map): section/class (Hybrid Tea, Floribunda, Miniature, Climber, Shrub, Polyantha), colour group, breeder, breeder country, Indian-bred, year range, decade, fragrance, price range, new this season, has awards, and HMF match status. Roses without a confirmed HMF match (none or fuzzy) are surfaced as "Not mapped": a toggle with a count above the results, a badge on the card and a note on the rose page.
 - Full-text fuzzy search across names, breeders and descriptions.
 - Sorting by name, year, price and breeder.
 - Filter state stored in the URL, so views can be shared.

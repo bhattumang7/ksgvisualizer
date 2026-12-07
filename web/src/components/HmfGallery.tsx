@@ -14,7 +14,7 @@ export function HmfGallery({ hmfId, hmfUrl, name, stored }: Readonly<{ hmfId: st
     );
   }
   if (!hmfId) {
-    return <Placeholder text="This rose hasn't been matched to HelpMeFind yet." />;
+    return <Placeholder text="Not mapped: we couldn't match this rose to a HelpMeFind plant, so there are no photos or HelpMeFind details." />;
   }
 
   const link = hmfUrl ?? `https://www.helpmefind.com/rose/pl.php?n=${hmfId}`;

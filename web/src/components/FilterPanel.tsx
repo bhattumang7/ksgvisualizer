@@ -97,8 +97,8 @@ export function FilterPanel({ filters, options, onChange }: Readonly<FilterPanel
           className="mt-1 w-full rounded-lg border border-border bg-card px-2 py-1.5 text-sm font-normal"
         >
           <option value="all">All roses</option>
-          <option value="matched">Mapped (done)</option>
-          <option value="unmatched">Pending</option>
+          <option value="matched">Mapped</option>
+          <option value="unmatched">Not mapped</option>
         </select>
       </label>
       <Group title="Section" options={options.classes} selected={filters.classes} onToggle={(v) => onChange({ classes: toggle(filters.classes, v) })} />

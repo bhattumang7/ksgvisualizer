@@ -63,5 +63,5 @@ test("rose page shows the stored photos with credits and a link back to HelpMeFi
 
 test("unmatched rose shows the placeholder", async ({ page }) => {
   await page.goto("/rose/raven");
-  await expect(page.getByText("hasn't been matched to HelpMeFind yet")).toBeVisible();
+  await expect(page.getByText("couldn't match this rose")).toBeVisible();
 });
