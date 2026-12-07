@@ -87,7 +87,8 @@ describe("rose page", () => {
   it("shows HMF-enriched facts for a matched rose", async () => {
     render(await RosePage({ params: params({ id: "princess-charlene-de-monaco" }) } as never));
     const f = facts();
-    expect(f.Colour).toBe("Light pink, peach shading. [Light apricot and pink.]");
+    expect(f["Colour (KSG)"]).toBe("(KSG text pending)");
+    expect(f["Colour (HMF)"]).toBe("Light pink, peach shading. [Light apricot and pink.]");
     expect(f.Fragrance).toBe("Strong fragrance.");
     expect(f.Parentage).toBe("seed: Louis de Funès ®; pollen: Pink Panther ® × Graham Thomas");
     expect(f.Habit).toBeTruthy();
@@ -103,7 +104,8 @@ describe("rose page", () => {
   it("shows catalogue facts, awards and the NEW badge for an unmatched rose", async () => {
     render(await RosePage({ params: params({ id: "abracadabra" }) } as never));
     const f = facts();
-    expect(f.Colour).toBe("multicolour");
+    expect(f["Colour (KSG)"]).toBe("Striped - brownish black red with specks and splashes of yellow");
+    expect(f["Colour (HMF)"]).toBeUndefined();
     expect(f.Fragrance).toBe("Not noted");
     expect(f.Price).toBe("₹200");
     expect(f.Habit).toBeUndefined();

@@ -36,7 +36,6 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `catalonia` | CATALONIA (Dot, 1980, Hybrid Tea) | 2.1017 | name matches or is a spelling variant. KSG: Dot 1980 Hybrid Tea. HMF: Pedro (Pere) Dot (Spain, 1931), Pernetiana. |
 | `celebrate-america` | CELEBRATE AMERICA (Tantau, 1991, Hybrid Tea) | 2.21665 | KSG name is a listed synonym. KSG: Tantau 1991 Hybrid Tea. HMF: Hans Jürgen Evers (1940-2007) (Germany, 1990), Hybrid Tea. |
 | `charleston` | CHARLESTON (Meilland, no year, Floribunda) | 2.17719 | two Meilland floribundas: 1963 (yellow to crimson) and 2007 (orange-pink). KSG: "golden yellow to crimson", so the 1963 one |
-| `chartreuse-de-parme` | CHARTREUSE DE PARME (Meilland, 1996, Shrub) | 2.24379 | KSG name is a listed synonym. KSG: Meilland 1996 Shrub. HMF: G. Delbard (France, 1996), Hybrid Tea, Shrub.   ( |
 | `chasin-rainbow` | CHASIN' RAINBOW (Saville, 1998, Miniature) | 2.1105 | name matches or is a spelling variant. KSG: Saville 1998 Miniature. HMF: F. Harmon Saville (1924-1997) (United States, before 1988), Miniature. |
 | `cherry-parfait` | CHERRY PARFAIT (Meilland, 2002, Hybrid Tea) | 2.33059 | KSG name is a listed synonym. KSG: Meilland 2002 Hybrid Tea. HMF: Alain Meilland (1940-....) (France, 2000), Floribunda, Grandiflora. |
 | `chris-beardshaw` | CHRIS BEARDSHAW (Carruth, 2008, Hybrid Tea) | 2.38980 | KSG name is a listed synonym. KSG: Carruth 2008 Hybrid Tea. HMF: Tom Carruth (United States, 2002), Hybrid Tea. |
@@ -64,7 +63,6 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `diamond-days-forever` | DIAMOND DAYS FOREVER (Fryer, 2006, Floribunda) | 2.41024 | KSG name is a listed synonym. KSG: Fryer 2006 Floribunda. HMF: Gareth Fryer (1948-....) (United Kingdom, 2006), Floribunda. |
 | `dolce-vita` | DOLCE VITA (Delbard, 1977, Hybrid Tea) | 2.1561 | name matches or is a spelling variant. KSG: Delbard 1977 Hybrid Tea. HMF: G. Delbard (France, 1971), Hybrid Tea. |
 | `dr-n-c-sen` | DR.N.C.SEN ((Maria Cecilia Freeman)- M.S.Viraraghavan, 2013, Hybrid Tea) | 2.70424 | KSG name is a listed synonym. KSG: (Maria Cecilia Freeman)- M.S.Viraraghavan 2013 Hybrid Tea. HMF: M.S. Viraraghavan (India, before 2013), Hybrid Gigantea, Hybrid Tea. |
-| `dream-come-true` | DREAM COME TRUE (Poltschmidt, 2006, Hybrid Tea) | 2.40131 | name matches or is a spelling variant. KSG: Poltschmidt 2006 Hybrid Tea. HMF: Linda Clark (United States, 2006), Hybrid Tea. |
 | `eblouissant` | EBLOUISSANT (no breeder, no year, Polyantha) | 2.1702 | name matches or is a spelling variant. KSG: -  Polyantha. HMF: Eugène Turbat & Compagnie (France, 1918), Polyantha. |
 | `eclair` | ECLAIR (Kirin Agri Bio, 2006, Polyantha) | 2.78323 | name matches or is a spelling variant. KSG: Kirin Agri Bio 2006 Polyantha. HMF: Kirin Agri Bio (Japan, 2006), Floribunda, Florists Rose, Polyantha. |
 | `embruixada` | EMBRUIXADA (Dot, 1980, Hybrid Tea) | 2.33682 | KSG name is a listed synonym. KSG: Dot 1980 Hybrid Tea. HMF: Simon (Simó) Dot (Spain, 1980), Hybrid Tea. |
@@ -113,12 +111,10 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `lyndal-dawn` | LYNDAL DAWN (Horner, 2000, Floribunda) | 2.32214 | KSG name is a listed synonym. KSG: Horner 2000 Floribunda. HMF: Colin P. Horner (1933-2005) (United Kingdom, 2000), Floribunda. |
 | `macha-meryl` | MACHA MERYL (Adam, 2004, Hybrid Tea) | 2.43286 | name matches or is a spelling variant. KSG: Adam 2004 Hybrid Tea. HMF: Michel Adam (France, 2004), Hybrid Tea. |
 | `madame-delbard` | MADAME DELBARD (Delbard, 1982, Hybrid Tea) | 2.19855 | name matches or is a spelling variant. KSG: Delbard 1982 Hybrid Tea. HMF: Georges Delbard (1905-1999) (France, 1980), Florists Rose, Hybrid Tea. |
-| `magdalena` | MAGDALENA (Adam, 2007, Hybrid Tea) | 2.43288 | name matches or is a spelling variant. KSG: Adam 2007 Hybrid Tea. HMF:  (),  |
 | `maria-shriver` | MARIA SHRIVER (no breeder, no year, Hybrid Tea) | 2.37447 | KSG name is a listed synonym. KSG: -  Hybrid Tea. HMF: Francois Dorieux II (1955-2015) (France, 2004), Grandiflora. |
 | `marquis-de-merteuil` | MARQUIS DE MERTEUIL (Atsuya Iwashita, 2011, Hybrid Tea) | 2.77754 | name matches or is a spelling variant. KSG: Atsuya Iwashita 2011 Hybrid Tea. HMF: Atsuya Iwashita (Japan, 2011), Shrub. |
 | `mauve-melody` | MAUVE MELODY (Raffel, 1962, Hybrid Tea) | 2.4197 | name matches or is a spelling variant. KSG: Raffel 1962 Hybrid Tea. HMF: Frank C. Raffel (United States, 1962), Hybrid Tea. |
 | `megami` | MEGAMI (Suzuki, 1980, Hybrid Tea) | 2.31206 | KSG name is a listed synonym. KSG: Suzuki 1980 Hybrid Tea. HMF: Seizo Suzuki (Japan, before 1970), Hybrid Tea. |
-| `megastar` | MEGASTAR (J & P, 2004, Hybrid Tea) | 2.46314 | name matches or is a spelling variant. KSG: J & P 2004 Hybrid Tea. HMF:  (), Hybrid Tea. |
 | `michel-desjoyeaux` | MICHEL DESJOYEAUX (Adam, 2012, Hybrid Tea) | 2.63363 | KSG name is a listed synonym. KSG: Adam 2012 Hybrid Tea. HMF: Michel Adam (France, 2010), Hybrid Tea. |
 | `midsummer-snow` | MIDSUMMER SNOW (Vissers, 2014, Floribunda) | 2.51752 | name matches or is a spelling variant. KSG: Vissers 2014 Floribunda. HMF: Martin Vissers (Belgium, 2001), Floribunda. |
 | `mind-games` | MIND GAMES (Dickson, 2012, Floribunda) | 2.64235 | KSG name is a listed synonym. KSG: Dickson 2012 Floribunda. HMF: Colin Dickson (1956-....) (United Kingdom, before 2010), Floribunda. |
@@ -142,7 +138,6 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `polarstern` | POLARSTERN (Tantau, 1982, Hybrid Tea) | 2.4898 | KSG name is a listed synonym. KSG: Tantau 1982 Hybrid Tea. HMF: Mathias Tantau, Jr. (1912 - 2006) (Germany, 1982), Hybrid Tea. |
 | `pompon-veranda` | POMPON VERANDA (Kordes, 2010, Hybrid Tea) | 2.46473 | KSG name is a listed synonym. KSG: Kordes 2010 Hybrid Tea. HMF: W. Kordes & Sons (Germany, 1999), Florists Rose, Hybrid Tea, Patio.   ( |
 | `poseidon` | POSEIDON (Kor, 2014, Floribunda) | 2.63414 | KSG name is a listed synonym. KSG: Kor 2014 Floribunda. HMF: Tim Hermann Kordes (Germany, 2004), Floribunda. |
-| `precious-love` | PRECIOUS LOVE (Kirkham, 2010, Floribunda) | 2.67148 | KSG name is a listed synonym. KSG: Kirkham 2010 Floribunda. HMF: Reinhard Noack (Germany, before 2011), Floribunda. |
 | `president-macia` | PRESIDENT MACIA (Leenders, 1933, Hybrid Tea) | 2.20158 | KSG name is a listed synonym. KSG: Leenders 1933 Hybrid Tea. HMF: Mathias Leenders (1883 - 1958) (Netherlands, before 1931), Hybrid Tea. |
 | `princess-de-monaco` | PRINCESS DE MONACO (Meilland, 1982, Hybrid Tea) | n=18083 | checked against the plant page (read in the first round of hand checks) |
 | `queen-of-hearts` | QUEEN OF HEARTS (Kordes, 2009, Floribunda) | 2.41581 | name matches or is a spelling variant. KSG: Kordes 2009 Floribunda. HMF: Wilhelm Kordes III (1953 - 2016) (Germany, 1997), Florists Rose, Hybrid Tea.   ( |
@@ -175,7 +170,6 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `super-trooper` | SUPER TROOPER (Fryer, 2010, Floribunda) | 2.62266 | name matches or is a spelling variant. KSG: Fryer 2010 Floribunda. HMF: Gareth Fryer (1948-....) (United Kingdom, before 2008), Floribunda. |
 | `tanned-beauty` | TANNED BEAUTY (Orard, 1998, Hybrid Tea) | 2.42560 | KSG name is a listed synonym. KSG: Orard 1998 Hybrid Tea. HMF: Joseph Orard (France, 1995), Hybrid Tea. |
 | `tanya` | TANYA (no breeder, no year, Hybrid Tea) | 2.6203 | name matches or is a spelling variant. KSG: -  Hybrid Tea. HMF: Maurice Combe (France, before 1959), Hybrid Tea. |
-| `tequila` | TEQUILA (Meilland, 2005, Floribunda) | 2.18232 | name matches or is a spelling variant. KSG: Meilland 2005 Floribunda. HMF: Marie-Louise (Louisette) Meilland (Paolino) (1920-1987) (France, before 1978), Floribunda. |
 | `terracotta` | TERRACOTTA (Meilland, 2002, Hybrid Tea) | 2.18927 | KSG name is a listed synonym. KSG: Meilland 2002 Hybrid Tea. HMF: Alain Meilland (1940-....) (France, 1994), Florists Rose, Hybrid Tea. |
 | `the-manju-rose-virvalencia` | THE MANJU ROSE(VIRVALENCIA) (M.S.Viraraghavan, 2019, Hybrid Tea) | 2.81337 | name matches or is a spelling variant. KSG: M.S.Viraraghavan 2019 Hybrid Tea. HMF: M.S. Viraraghavan (India, 2010), Hybrid Gigantea. |
 | `the-mccartney-rose` | THE MCCARTNEY ROSE (Meilland, 1991, Hybrid Tea) | 2.6245 | KSG name is a listed synonym. KSG: Meilland 1991 Hybrid Tea. HMF: Alain Meilland (1940-....) (France, before 1988), Hybrid Tea. |
@@ -204,7 +198,6 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `clg-amadeus` | CLG.AMADEUS (Kordes, 2006), Climber | 2.39720 | Searched without the CLG. prefix, class Climber. HMF: Amadeus ™, Kordes 2003, Large-Flowered Climber (the hybrid tea Amadeus is a different plant). |
 | `clg-baby-romantica` | CLG.BABY ROMANTICA (Meilland, 2004), Climber | 2.67242 | Searched without the CLG. prefix, class Climber. HMF: Baby Romantica, Meilland 2010, Large-Flowered Climber (2.38907 is the miniature). |
 | `clg-golden-gate` | CLG.GOLDEN GATE (Kordes, 2004), Climber | 2.39721 | Searched without the CLG. prefix, class Climber. HMF: Golden Gate ®, Kordes 1995, Large-Flowered Climber. |
-| `clg-ole` | CLG. OLE (Tejganga Roses, 1996), Climber | 2.25360 | Searched without the CLG. prefix, class Climber. HMF: Olé, Cl ™, climbing grandiflora, orange-red (2.45410 is a Zuzek shrub). |
 | `clg-candyland` | CLG.CANDYLAND (Carruth, 2007), Climber | 2.40938 | Searched without the CLG. prefix, class Climber. HMF: 'WEKrosopela', Tom Carruth, Large-Flowered Climber; Candyland is its name. |
 | `clg-oh-wow` | CLG.OH WOW (Carruth, 2011), Climber | 2.61780 | Searched without the CLG. prefix, class Climber. HMF: 'Purple Splash ®', Tom Carruth, Large-Flowered Climber; HMF redirects the name. |
 | `clg-painter-s-palette` | CLG.PAINTER'S PALETTE (Moore, 1984), Climber | 2.18968 | Searched without the CLG. prefix, class Climber. HMF: 'MORpale', Moore 1984, miniature; HMF redirects the name (no climbing form listed). |
@@ -253,10 +246,8 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `deborah-beggs-moncrief` | DEBORAH BEGGS MONCRIEF (J.H.Williams, 1995, Hybrid Tea) | 2.1480 | Misspelt or alternate name in the catalogue; HMF 'Deborah Moncrief ™', see HMF page, Hybrid Tea. Checked on the plant page. |
 | `diane-de-poitiers` | DIANE DE POITIERS (no breeder, no year, Hybrid Tea) | 2.43578 | Misspelt or alternate name in the catalogue; HMF 'Diane de Poitiers', Paul Croix (1924-1999) (France, 1985), Hybrid Tea. Checked on the plant page. |
 | `ecole-d-ecolly` | ECOLE D'ECOLLY (Laperriere, 1988, Hybrid Tea) | 2.32487 | Misspelt or alternate name in the catalogue; HMF 'École d'Ecully®', Louis Laperrière (France, 1988), Hybrid Tea. Checked on the plant page. |
-| `elina` | ELINA (NIRP, 1984, Hybrid Tea) | 2.2588 | Misspelt or alternate name in the catalogue; HMF 'Elina ®', Colin Dickson (1956-, Hybrid Tea. Checked on the plant page. |
 | `fanny-ardent` | FANNY ARDENT (Adam, 2004, Hybrid Tea) | 2.39449 | Misspelt or alternate name in the catalogue; HMF 'ADArocona', Michel Adam (France, before 2001), Hybrid Tea. Checked on the plant page. |
 | `first-federal-s-rennaissance` | FIRST FEDERAL'S RENNAISSANCE (Warriner, 1980, Hybrid Tea) | 2.2760 | Misspelt or alternate name in the catalogue; HMF 'First Federal's Renaissance', William A, Hybrid Tea. Checked on the plant page. |
-| `forever` | FOREVER (Armstrong, 1978, Hybrid Tea) | 2.33248 | Misspelt or alternate name in the catalogue; HMF 'Forever', Hendrik W, Hybrid Tea. Checked on the plant page. |
 | `fortyniner` | FORTYNINER (Swim, 1949, Hybrid Tea) | 2.2811 | Misspelt or alternate name in the catalogue; HMF 'Forty-niner', Herbert C, Hybrid Tea. Checked on the plant page. |
 | `glowing-peace` | GLOWING PEACE (Meilland, 2000, Hybrid Tea) | 2.26374 | Misspelt or alternate name in the catalogue; HMF 'Glowing Peace', Meilland International (France, 1998), Grandiflora, Hybrid Tea. Checked on the plant page. |
 | `golden-age` | GOLDEN AGE (Certified, 2003, Hybrid Tea) | 2.34121 | Misspelt or alternate name in the catalogue; HMF 'Golden Age', John & Robyn Sheldon (United States, 2001), Hybrid Tea. Checked on the plant page. |
@@ -281,7 +272,6 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `moon-drops` | MOON DROPS (Delforge, 1985, Hybrid Tea) | 2.4372 | Misspelt or alternate name in the catalogue; HMF 'Moondrops 85', Wilfried Delforge / Select Delforge (Belgium, 1985), Hybrid Tea. Checked on the plant page. |
 | `my-lovely-dad` | MY LOVELY DAD (Fryer, 2010, Hybrid Tea) | 2.50770 | Misspelt or alternate name in the catalogue; HMF 'Moody Blue', Gareth Fryer (1948-, Hybrid Tea. Checked on the plant page. |
 | `october-fest` | OCTOBER FEST (McGredy, 1999, Hybrid Tea) | 2.19812 | Misspelt or alternate name in the catalogue; HMF 'MAClanter', Samuel Darragh (1932-2019) McGredy IV (1989), Grandiflora. Checked on the plant page. |
-| `paul-gauguin` | PAUL GAUGUIN (Meilland, 2009, Hybrid Tea) | 2.41028 | Misspelt or alternate name in the catalogue; HMF 'Paul Gauguin ®', see HMF page, Shrub. Checked on the plant page. |
 | `prestige-de-lyon` | PRESTIGE DE LYON (no breeder, 1992, Hybrid Tea) | 2.18928 | Misspelt or alternate name in the catalogue; HMF '21 Again!', Alain Meilland (1940-, Hybrid Tea. Checked on the plant page. |
 | `primosole` | PRIMOSOLE (Barni, no year, Hybrid Tea) | 2.28379 | Misspelt or alternate name in the catalogue; HMF 'Primo Sole ®', Vittorio Barni (1914-1999) (Italy, 1987), Hybrid Tea. Checked on the plant page. |
 | `pulman-orient-express` | PULMAN ORIENT EXPRESS (Twomy, 2001, Hybrid Tea) | 2.33736 | Misspelt or alternate name in the catalogue; HMF 'BAIpeace', Peter Ping Lim ：林 彬 (United States, 1991), Hybrid Tea. Checked on the plant page. |
@@ -292,7 +282,6 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `spell-caster` | SPELL CASTER (Warriner, 1992, Hybrid Tea) | 2.2436 | Misspelt or alternate name in the catalogue; HMF 'Spellcaster', William A, Grandiflora. Checked on the plant page. |
 | `steve-hoffmeyr` | STEVE HOFFMEYR (Delbard, 2009, Hybrid Tea) | 2.76326 | Misspelt or alternate name in the catalogue; HMF 'Rose Search', see HMF page, . Checked on the plant page. |
 | `stepping-out` | STEPPING OUT (Bridges, 1995, Hybrid Tea) | 2.5969 | Misspelt or alternate name in the catalogue; HMF 'Steppin' Out', Dennis A, Hybrid Tea. Checked on the plant page. |
-| `therese-de-lisieux` | THERESE DE LISIEUX (Winchel, 1993, Hybrid Tea) | 2.32446 | Misspelt or alternate name in the catalogue; HMF 'Thérèse de Lisieux ®', Joseph Orard (France, before 1991), Hybrid Tea. Checked on the plant page. |
 | `tira-misu` | TIRA MISU (Teranishi, 1994, Hybrid Tea) | 2.24172 | Misspelt or alternate name in the catalogue; HMF 'Tira-Mi-Su', Kikuo Teranishi (Japan, 1999), Hybrid Tea. Checked on the plant page. |
 | `tsuki-akari` | TSUKI AKARI (Ota, 1984, Hybrid Tea) | 2.26048 | Misspelt or alternate name in the catalogue; HMF 'Tsukiakari', Kaichiro Ōta (Japan, 1984), Hybrid Tea. Checked on the plant page. |
 | `valencia-89` | VALENCIA '89 (Kordes, 1989, Hybrid Tea) | 2.4465 | Misspelt or alternate name in the catalogue; HMF 'New Valencia', see HMF page, Hybrid Tea. Checked on the plant page. |
@@ -385,3 +374,31 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `clg-crimson-boquet` | CLG. CRIMSON BOQUET (Kasturi & Sriram, 2015), Climber | HMF 'Crimson Bouquet' is the Kordes grandiflora; no climbing sport listed |
 | `clg-perfume-royale` | CLG.PERFUME ROYALE (Adam, 2010), Climber | no HMF plant named Perfume Royale or Perfume Royal |
 | `clg-eiffel-2000` | CLG.EIFFEL 2000 (Kordes, 2009), Climber | HMF 'Tour Eiffel 2000' is a red Delbard climber (1998); KSG says light pink, Kordes 2009 |
+| `wedding-celebration` | WEDDING CELEBRATION (Poulsen, 2006, Hybrid Tea) | Different rose: HMF plant is by Colin Horner (deep yellow shrub); catalogue says Poulsen, dark red. Was linked to 2.18203. |
+| `faye` | FAYE (Mathew, 2012, Floribunda) | Different rose: HMF plant is by Olesen/Poulsen (deep pink mini-flora); catalogue says Mathew, golden yellow. Was linked to 2.71255. |
+| `dream-come-true` | DREAM COME TRUE (Poltschmidt, 2006, Hybrid Tea) | Different rose: HMF plant was found by Linda Clark (light yellow); catalogue says Poltschmidt, yellow edged ruby red. Was linked to 2.40131. |
+| `anticipation` | ANTICIPATION (Burks, 1990, Hybrid Tea) | Breeder differs: HMF 2.287 says "Bred by Meilland International (France, 1990)". Unlinked; re-check if a matching plant turns up. |
+| `butter-cream` | BUTTER CREAM (Zary, 2003, Hybrid Tea) | Breeder differs: HMF 2.36941 says "Bred by Robert B. Martin, Jr. (United States, 2002)". Unlinked; re-check if a matching plant turns up. |
+| `crazy-spire` | CRAZY SPIRE (Delbard, 1995, Hybrid Tea) | Breeder differs: HMF 2.71481 says "Bred by Samuel Darragh (1932-2019) McGredy IV (1989)". Unlinked; re-check if a matching plant turns up. |
+| `elina` | ELINA (NIRP, 1984, Hybrid Tea) | Breeder differs: HMF 2.2588 says "Bred by Colin Dickson (1956-....) (United Kingdom, before 1981). Bred by Patrick Dickson (1926-2012) (United Kingdom, before 1981)". Unlinked; re-check if a matching plant turns up. |
+| `forever` | FOREVER (Armstrong, 1978, Hybrid Tea) | Breeder differs: HMF 2.33248 says "Bred by Hendrik W. Oly (Netherlands)". Unlinked; re-check if a matching plant turns up. |
+| `golden-dance` | GOLDEN DANCE (Dorrieux, 1991, Floribunda) | Breeder differs: HMF 2.28404 says "Bred by Vittorio Barni (1914-1999) (Italy, 1991)". Unlinked; re-check if a matching plant turns up. |
+| `harvest-sun` | HARVEST SUN (Barni, 2001, Hybrid Tea) | Breeder differs: HMF 2.3194 says "Bred by Ted Brown (Canada, 1997)". Unlinked; re-check if a matching plant turns up. |
+| `heidi-jayne` | HEIDI JAYNE (Carlile, 1987, Hybrid Tea) | Breeder differs: HMF 2.3232 says "Bred by L. Esser & Son (United Kingdom, 1986)". Unlinked; re-check if a matching plant turns up. |
+| `paul-gauguin` | PAUL GAUGUIN (Meilland, 2009, Hybrid Tea) | Breeder differs: HMF 2.41028 says "Bred by G. Delbard (France, 2006)". Unlinked; re-check if a matching plant turns up. |
+| `sabine-bosman` | SABINE BOSMAN (Meilland, 2009, Hybrid Tea) | Breeder differs: HMF 2.75071 says "Bred by G. Delbard (France, before 2009)". Unlinked; re-check if a matching plant turns up. |
+| `chartreuse-de-parme` | CHARTREUSE DE PARME (Meilland, 1996, Shrub) | Breeder differs: HMF 2.24379 says "Bred by G. Delbard (France, 1996)". Unlinked; re-check if a matching plant turns up. |
+| `sakuragai` | SAKURAGAI (Kordes, 1996, Hybrid Tea) | Breeder differs: HMF 2.64822 says "Introduced in Japan by Keisei Rose Nurseries Inc. in 1996 as 'Sakuragai'". Unlinked; re-check if a matching plant turns up. |
+| `hakuun` | HAKUUN (Harkness, 1977, Floribunda) | Breeder differs: HMF 2.17707 says "Bred by Niels Dines Poulsen (1919-2003) (Denmark, 1962)". Unlinked; re-check if a matching plant turns up. |
+| `precious-love` | PRECIOUS LOVE (Kirkham, 2010, Floribunda) | Breeder differs: HMF 2.67148 says "Bred by Reinhard Noack (Germany, before 2011)". Unlinked; re-check if a matching plant turns up. |
+| `special-friend` | SPECIAL FRIEND (Tantau, 1997, Floribunda) | Breeder differs: HMF 2.31482 says "Bred by Gordon Wilson Kirkham (United Kingdom, before 1997)". Unlinked; re-check if a matching plant turns up. |
+| `clg-ole` | CLG. OLE (Tejganga Roses, 1996, Climber) | Breeder differs: HMF 2.25360 says "Discovered by George Sievers Haight (United States, before 1982). Discovered by Seizo Suzuki (Japan, 1987)". Unlinked; re-check if a matching plant turns up. |
+| `pink-spray` | PINK SPRAY (G.Kasturi Rangan, 1973, Polyantha) | Breeder differs: HMF 2.4859 says "Bred by Louis Lens (1924-2001) (Belgium, before 1980)". Unlinked; re-check if a matching plant turns up. |
+| `pink-spray-2` | PINK SPRAY (G.Kasturi Rangan, 1973, Polyantha) | Breeder differs: HMF 2.4859 says "Bred by Louis Lens (1924-2001) (Belgium, before 1980)". Unlinked; re-check if a matching plant turns up. |
+| `tivoli` | TIVOLI (Poulson, 1996, Hybrid Tea) | Breeder differs: HMF 2.22506 says "Bred by Svend Poulsen (1884-1974) (Denmark, 1955)". Unlinked; re-check if a matching plant turns up. |
+| `magdalena` | MAGDALENA (Adam, 2007, Hybrid Tea) | Breeder differs: HMF 2.43288 says "Bred by NIRP International (France, before 2007)". Unlinked; re-check if a matching plant turns up. |
+| `white-queen-elizabeth` | WHITE QUEEN ELIZABETH (K.Alban, 1965, Hybrid Tea) | Breeder differs: HMF 2.6544 says "Discovered by Banner (United Kingdom, 1965)". Unlinked; re-check if a matching plant turns up. |
+| `therese-de-lisieux` | THERESE DE LISIEUX (Winchel, 1993, Hybrid Tea) | Breeder differs: HMF 2.32446 says "Bred by Joseph Orard (France, before 1991)". Unlinked; re-check if a matching plant turns up. |
+| `megastar` | MEGASTAR (J & P, 2004, Hybrid Tea) | Breeder differs: HMF 2.46314 says "Introduced in Italy by Rose Barni in 2005 as 'Megastar '04'". Unlinked; re-check if a matching plant turns up. |
+| `tequila` | TEQUILA (Meilland, 2005, Floribunda) | Probably a different rose of the same name (year and colour differ): HMF 2.18232 says "Bred by Marie-Louise (Louisette) Meilland (Paolino) (1920-1987) (France, before 1978)". Unlinked; re-check if a matching plant turns up. |
+| `bad-worishofen` | BAD WORISHOFEN (Kordes, 2005, Floribunda) | Probably a different rose of the same name (year and colour differ): HMF 2.50785 says "Bred by Wilhelm Kordes III (1953 - 2016) (Germany, 1972)". Unlinked; re-check if a matching plant turns up. |

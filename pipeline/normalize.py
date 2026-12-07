@@ -9,7 +9,7 @@ from .parse import parse_entry
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
-# explicit multi/bi-colour wording wins; otherwise the earliest colour word in the text decides
+# explicit multi/bi-colour wording wins; then the catalogue text; the linked HMF plant's colour only fills what the text can't decide
 MULTI_RE = re.compile(r"multi-?colou?r|rainbow|colou?r[- ]changing|changing colou?r|tri-?colou?r")
 BI_RE = re.compile(r"bi-?colou?r|two-?tone|picotee|striped|stripes|streak|splash|handpaint|hand-painted")
 # Only direct colour names; a text naming more than one family is left undecided.
@@ -19,7 +19,7 @@ COLOUR_WORDS = [
     ("orange", r"\borange\b"),
     ("yellow", r"\b(?:yellow|golden|canary|lemon)\b"),
     ("white", r"\b(?:white|ivory)\b"),
-    ("mauve", r"\b(?:mauve|lavender|lilac|purple|violet)\b"),
+    ("mauve", r"\b(?:mauve|lavender|lilac|purple|violet|blue)\b"),
 ]
 FRAGRANCE_RE = re.compile(
     r"([^.,]*?\b(?:(?:very |mild |strong |light |spicy |sweet |rich |intense |delicious |fruity |lovely )*"
@@ -45,9 +45,49 @@ def slug(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
+# any word that shows a sentence is talking about colour (wider than the families above)
+COLOUR_HINT_RE = re.compile(
+    r"\b(?:red|crimson|scarlet|maroon|burgundy|vermill?ion|pink|rose|cerise|carmine|magenta|coral|salmon|orange|apricot|"
+    r"peach|copper|tangerine|yellow|gold|golden|lemon|canary|amber|white|ivory|cream|creamy|mauve|lavender|lilac|purple|"
+    r"violet|plum|blue|brown|bronze|russet|black|green|bi-?colou?r|multi-?colou?r\w*|blend\w*|striped?)\b", re.I)
+
+
 def colour_text(desc: str) -> str:
-    m = re.match(r"(.+?[a-z)])\.(?=[A-Z\s]|$)", desc, re.S)
-    return (m.group(1) if m else desc).strip()
+    """The first sentence that names a colour (entries often open with "Grandiflora." or "Japanese.")."""
+    sentences = [s.strip() for s in re.split(r"(?<=[a-z)])\.(?=[A-Z\s]|$)", desc) if s.strip(" .")]
+    first = next((s for s in sentences if COLOUR_HINT_RE.search(s)), sentences[0] if sentences else desc)
+    return first.rstrip(" .")
+
+
+# HMF / ARS colour words -> filter group. The last one in the leading phrase wins ("orange-pink" is a pink).
+HMF_WORDS = {
+    "red": "red", "crimson": "red", "scarlet": "red", "pink": "pink", "carmine": "pink", "orange": "orange",
+    "apricot": "orange", "peach": "orange", "russet": "orange", "vermilion": "orange", "coral": "pink",
+    "salmon": "pink", "yellow": "yellow", "white": "white", "cream": "white", "mauve": "mauve",
+    "purple": "mauve", "lavender": "mauve", "lilac": "mauve",
+}
+
+
+def hmf_colour_group(colour: str | None) -> str | None:
+    """Group of an HMF bloom colour such as "Deep pink, lighter reverse."."""
+    t = (colour or "").lower()
+    lead = re.split(r"[,.\[]", t, maxsplit=1)[0]
+    if re.search(r"stripes|striped", t.split(".")[0]):
+        return "bicolour"
+    if re.search(r"\borange[- ]red\b", lead):
+        return "red"
+    found = [HMF_WORDS[w] for w in re.findall(r"[a-z]+", lead) if w in HMF_WORDS]
+    return found[-1] if found else None
+
+
+def hmf_colour(hmf: dict) -> str | None:
+    """Saved HMF colour of a confirmed link, or None."""
+    if hmf.get("match_confidence") not in ("exact", "manual"):
+        return None
+    m = re.search(r"[?&]l=(2\.\d+)", hmf.get("url") or "")
+    key = hmf.get("id") or (m[1] if m else None)
+    path = DATA / "hmf" / f"{key}.json"
+    return json.loads(path.read_text()).get("colour") if key and path.exists() else None
 
 
 def colour_group(text: str) -> str | None:
@@ -56,6 +96,8 @@ def colour_group(text: str) -> str | None:
         return "multicolour"
     if BI_RE.search(t):
         return "bicolour"
+    # the colour of the eye or centre is not the colour of the bloom ("blue with a white eye")
+    t = re.sub(r"\bwith (?:a )?(?:white|yellow|golden) (?:eye|cent(?:re|er))\b", "", t)
     found = [g for g, pat in COLOUR_WORDS if re.search(pat, t)]
     return found[0] if len(found) == 1 else None
 
@@ -124,7 +166,11 @@ def build():
         ov_path.write_text("{}\n")
     overrides = json.loads(ov_path.read_text() or "{}")
     for r in roses:
-        r.update(overrides.get(r["id"], {}))
+        o = overrides.get(r["id"], {})
+        r.update(o)
+        # after the overrides, because they decide which HMF plant the rose is
+        if "colour_group" not in o and r["colour_group"] is None:
+            r["colour_group"] = hmf_colour_group(hmf_colour(r["hmf"]))
     # `merge_into` marks a catalogue entry as a repeat of another one (same rose listed under two classes): only the target is kept.
     roses = [r for r in roses if not r.pop("merge_into", None)]
 

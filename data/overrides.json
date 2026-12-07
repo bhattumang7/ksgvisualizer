@@ -247,8 +247,8 @@
   "chartreuse-de-parme": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.24379",
-      "match_confidence": "manual"
+      "url": null,
+      "match_confidence": "none"
     }
   },
   "chasin-rainbow": {
@@ -450,8 +450,8 @@
   "dream-come-true": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.40131",
-      "match_confidence": "manual"
+      "url": null,
+      "match_confidence": "none"
     }
   },
   "duett-balconia": {
@@ -492,8 +492,8 @@
   "elina": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.2588",
-      "match_confidence": "manual"
+      "url": null,
+      "match_confidence": "none"
     }
   },
   "embruixada": {
@@ -569,8 +569,8 @@
   "forever": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.33248",
-      "match_confidence": "manual"
+      "url": null,
+      "match_confidence": "none"
     }
   },
   "fragrant-apricot": {
@@ -898,8 +898,8 @@
   "magdalena": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.43288",
-      "match_confidence": "manual"
+      "url": null,
+      "match_confidence": "none"
     }
   },
   "majestic": {
@@ -954,8 +954,8 @@
   "megastar": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.46314",
-      "match_confidence": "manual"
+      "url": null,
+      "match_confidence": "none"
     }
   },
   "michel-desjoyeaux": {
@@ -1129,8 +1129,8 @@
   "precious-love": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.67148",
-      "match_confidence": "manual"
+      "url": null,
+      "match_confidence": "none"
     }
   },
   "president-macia": {
@@ -1402,8 +1402,8 @@
   "tequila": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.18232",
-      "match_confidence": "manual"
+      "url": null,
+      "match_confidence": "none"
     }
   },
   "terracotta": {
@@ -1619,8 +1619,8 @@
   "clg-ole": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.25360",
-      "match_confidence": "manual"
+      "url": null,
+      "match_confidence": "none"
     }
   },
   "clg-candyland": {
@@ -2014,8 +2014,8 @@
   "paul-gauguin": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.41028",
-      "match_confidence": "manual"
+      "url": null,
+      "match_confidence": "none"
     }
   },
   "prestige-de-lyon": {
@@ -2077,8 +2077,8 @@
   "therese-de-lisieux": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.32446",
-      "match_confidence": "manual"
+      "url": null,
+      "match_confidence": "none"
     }
   },
   "tira-misu": {
@@ -2597,6 +2597,125 @@
       "id": null,
       "url": "https://www.helpmefind.com/gardening/l.php?l=2.24916",
       "match_confidence": "manual"
+    }
+  },
+  "wedding-celebration": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "faye": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "anticipation": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "butter-cream": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "crazy-spire": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "golden-dance": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "harvest-sun": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "heidi-jayne": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "sabine-bosman": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "sakuragai": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "hakuun": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "special-friend": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "pink-spray": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "pink-spray-2": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "tivoli": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "white-queen-elizabeth": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
+    }
+  },
+  "bad-worishofen": {
+    "hmf": {
+      "id": null,
+      "url": null,
+      "match_confidence": "none"
     }
   }
 }
