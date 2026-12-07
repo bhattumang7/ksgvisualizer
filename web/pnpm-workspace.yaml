@@ -1,3 +1,6 @@
 ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
+# @sonar/scan pins node-forge 1.4.3 (GHSA-w73w-hhm4-q25p); remove once it ships with a patched version
+overrides:
+  node-forge: ^1.4.4
