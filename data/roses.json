@@ -37685,18 +37685,18 @@
   "breeder_raw": "Interplant",
   "breeder_id": "interplant",
   "year_raw": null,
-  "year": null,
+  "year": 2015,
   "awards": [],
-  "colour_text": "Deep red",
+  "colour_text": "Dark red",
   "colour_group": "red",
   "fragrance": null,
-  "description": "Deep red, velvety cut rose introduced in 2011. Taken from a FloralDaily trade article, not confirmed as the plant KSG sells.",
+  "description": "Dark red. Double (17-25 petals) bloom form.",
   "price_inr": 450,
   "ksg_page": null,
   "hmf": {
    "id": null,
    "url": "https://www.helpmefind.com/gardening/l.php?l=2.72667",
-   "match_confidence": "fuzzy"
+   "match_confidence": "manual"
   },
   "links": {
    "wikidata": null,

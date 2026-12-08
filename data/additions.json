@@ -1172,15 +1172,15 @@
   "ksg_name": "EXPLORER",
   "class": null,
   "breeder_raw": "Interplant",
-  "year": null,
-  "colour_text": "Deep red",
+  "year": 2015,
+  "colour_text": "Dark red",
   "fragrance": null,
-  "description": "Deep red, velvety cut rose introduced in 2011. Taken from a FloralDaily trade article, not confirmed as the plant KSG sells.",
+  "description": "Dark red. Double (17-25 petals) bloom form.",
   "price_inr": 450,
   "hmf": {
    "id": null,
    "url": "https://www.helpmefind.com/gardening/l.php?l=2.72667",
-   "match_confidence": "fuzzy"
+   "match_confidence": "manual"
   }
  },
  {
