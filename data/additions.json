@@ -1587,7 +1587,7 @@
   "id": "tycoon",
   "ksg_name": "TYCOON",
   "class": null,
-  "breeder_raw": null,
+  "breeder_raw": "Interplant",
   "year": null,
   "colour_text": "Orange",
   "fragrance": null,
