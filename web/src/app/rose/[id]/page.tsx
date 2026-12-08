@@ -5,9 +5,9 @@ import { isHmfVerified, joinBreeders } from "@/lib/catalogue";
 import { loadDataset } from "@/lib/data";
 import { loadHmfDetails } from "@/lib/hmf-store";
 import { hmfKey } from "@/lib/hmf";
-import { loadStoredPhotos } from "@/lib/photos";
+import { loadSourcedPhotos, loadStoredPhotos } from "@/lib/photos";
 import { AllRosesLink } from "@/components/AllRosesLink";
-import { HmfGallery } from "@/components/HmfGallery";
+import { HmfGallery, SourcedGallery } from "@/components/HmfGallery";
 
 const all = () => {
   const { roses, breeders } = loadDataset();
@@ -34,6 +34,7 @@ export default async function RosePage({ params }: Readonly<PageProps<"/rose/[id
   const snapshotKey = verified ? hmfKey(rose.hmf) : null;
   const hmfUrl = verified ? rose.hmf.url : null;
   const storedPhotos = snapshotKey ? loadStoredPhotos(snapshotKey) : null;
+  const own = storedPhotos?.length ? null : loadSourcedPhotos(rose.id);
   const hmf = snapshotKey ? loadHmfDetails(snapshotKey) : null;
   // Roses added from data/additions.json are not in the PDF.
   const fromNewList = rose.is_new && rose.ksg_page === null;
@@ -70,7 +71,11 @@ export default async function RosePage({ params }: Readonly<PageProps<"/rose/[id
       )}
 
       <div className="mt-5">
-        <HmfGallery hmfId={storedPhotos ? snapshotKey : hmfId} hmfUrl={hmfUrl} name={rose.canonical_name} stored={storedPhotos} />
+        {own ? (
+          <SourcedGallery name={rose.canonical_name} own={own} />
+        ) : (
+          <HmfGallery hmfId={storedPhotos ? snapshotKey : hmfId} hmfUrl={hmfUrl} name={rose.canonical_name} stored={storedPhotos} />
+        )}
       </div>
 
       <p className="mt-6 text-lg leading-relaxed">{rose.description}</p>

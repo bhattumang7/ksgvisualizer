@@ -3,6 +3,8 @@ import type { Breeder, Rose } from "./schema";
 
 /** A snapshotted HMF photo shown on a listing card. */
 export interface CardPhoto {
+  /** Set when the photo is not from HelpMeFind. */
+  source?: string;
   src: string;
   width: number;
   height: number;

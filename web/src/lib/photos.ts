@@ -34,13 +34,37 @@ export function loadStoredPhotos(hmfId: string): StoredPhoto[] | null {
   }
 }
 
+export interface SourcedPhotos {
+  source: string;
+  sourceUrl: string;
+  photos: StoredPhoto[];
+}
+
+/** Hand-added photos from somewhere other than HelpMeFind, in public/photos/own/<roseId>/, or null. */
+export function loadSourcedPhotos(roseId: string): SourcedPhotos | null {
+  if (!/^[a-z0-9-]+$/.test(roseId)) return null;
+  const dir = path.join(/* turbopackIgnore: true */ process.cwd(), "public", "photos", "own", roseId);
+  try {
+    const m = JSON.parse(fs.readFileSync(path.join(dir, "index.json"), "utf8"));
+    return {
+      source: m.source,
+      sourceUrl: m.sourceUrl,
+      photos: m.photos.map(({ file, ...p }: Omit<StoredPhoto, "src"> & { file: string }) => ({ ...p, src: withBasePath(`/photos/own/${roseId}/${file}`) })),
+    };
+  } catch {
+    return null;
+  }
+}
+
 /** Attaches the stored photos (without credit-page URLs we don't need) to each rose for listing cards. */
 export function withCardPhotos(roses: CatalogueRose[]): CatalogueRose[] {
   return roses.map((r) => {
     // Same rule as the rose page: an unconfirmed (fuzzy) match could be a different rose, so no photos.
     const key = isHmfVerified(r.hmf) ? hmfKey(r.hmf) : null;
-    const stored = key ? loadStoredPhotos(key) : null;
+    const hmf = key ? loadStoredPhotos(key) : null;
+    const own = hmf?.length ? null : loadSourcedPhotos(r.id);
+    const stored = hmf?.length ? hmf : own?.photos;
     if (!stored?.length) return r;
-    return { ...r, photos: stored.map(({ src, width, height, pageUrl, credit }) => ({ src, width, height, pageUrl, credit })) };
+    return { ...r, photos: stored.map(({ src, width, height, pageUrl, credit }) => ({ src, width, height, pageUrl, credit, ...(own && { source: own.source }) })) };
   });
 }

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { withBasePath } from "@/lib/base-path";
 import { joinBreeders } from "@/lib/catalogue";
-import { loadStoredPhotos, withCardPhotos } from "@/lib/photos";
+import { loadSourcedPhotos, loadStoredPhotos, withCardPhotos } from "@/lib/photos";
 import { RoseSchema } from "@/lib/schema";
 import { z } from "zod";
 
@@ -23,5 +23,10 @@ describe("withCardPhotos", () => {
     expect(withCardPhotos(make(null))[0].photos).toBeUndefined();
     expect(withCardPhotos(make("1"))[0].photos).toBeUndefined();
     expect(loadStoredPhotos("../x")).toBeNull();
+  });
+  it("falls back to hand-added photos and keeps their source", () => {
+    const [r] = withCardPhotos([{ ...make(null)[0], id: "crown-jewel" }]);
+    expect(r.photos?.[0]).toMatchObject({ src: withBasePath("/photos/own/crown-jewel/1.webp"), source: "IRF Roses", credit: "IRF Roses" });
+    expect(loadSourcedPhotos("../x")).toBeNull();
   });
 });

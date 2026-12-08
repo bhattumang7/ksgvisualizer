@@ -1,4 +1,4 @@
-import type { StoredPhoto } from "@/lib/photos";
+import type { SourcedPhotos, StoredPhoto } from "@/lib/photos";
 
 export function HmfGallery({ hmfId, hmfUrl, name, stored }: Readonly<{ hmfId: string | null; hmfUrl: string | null; name: string; stored: StoredPhoto[] | null }>) {
   const photos = stored ?? [];
@@ -47,6 +47,30 @@ export function HmfGallery({ hmfId, hmfUrl, name, stored }: Readonly<{ hmfId: st
           View on HelpMeFind
         </a>
         <span className="text-muted"> for more photos, ratings and details.</span>
+      </p>
+    </section>
+  );
+}
+
+/** Hand-added photos from another source, each linking back to it. */
+export function SourcedGallery({ name, own }: Readonly<{ name: string; own: SourcedPhotos }>) {
+  return (
+    <section aria-label={`Photos of ${name} from ${own.source}`}>
+      <ul className="-mx-4 flex snap-x scroll-pl-4 gap-3 overflow-x-auto px-4 pb-2">
+        {own.photos.map((p) => (
+          <li key={p.src} className="shrink-0 snap-start">
+            <a href={p.pageUrl} target="_blank" rel="noopener noreferrer">
+              {/* eslint-disable-next-line @next/next/no-img-element -- stored photo */}
+              <img src={p.src} width={p.width} height={p.height} loading="lazy" alt={`${name}, from ${own.source}`} className="h-64 w-auto rounded-lg border border-border" />
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-2 text-sm text-muted">
+        Photo:{" "}
+        <a className="font-medium text-accent underline" href={own.sourceUrl} target="_blank" rel="noopener noreferrer">
+          {own.source}
+        </a>
       </p>
     </section>
   );
