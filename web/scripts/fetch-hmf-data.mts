@@ -64,7 +64,9 @@ try {
       const wait = last + GAP_MS + Math.random() * Math.min(1500, GAP_MS) - Date.now();
       if (wait > 0) await sleep(wait);
       last = Date.now();
-      const url = hmfPlantUrl(id);
+      // The rose's own link, which may carry the name suffix some plants need.
+      const url = roses.find((r) => idOf(r.hmf) === id && r.hmf.url?.includes("l.php"))?.hmf.url ?? hmfPlantUrl(id);
+      let opened = url;
       const res = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30000 });
       if (res && blocked(res.status())) throw new Blocked(`HTTP ${res.status()} from ${url}`);
       if (!res?.ok()) {
@@ -73,8 +75,9 @@ try {
       }
       let details = parseDetails(await page.content(), id);
       for (const suffix of Object.keys(details.rows).length ? [] : suffixes(id)) {
+        opened = hmfPlantUrl(id) + suffix;
         await sleep(GAP_MS);
-        await page.goto(url + suffix, { waitUntil: "domcontentloaded", timeout: 30000 });
+        await page.goto(opened, { waitUntil: "domcontentloaded", timeout: 30000 });
         details = parseDetails(await page.content(), id);
         if (Object.keys(details.rows).length) break;
       }
@@ -82,6 +85,7 @@ try {
         console.error(`${id}: no details found in the page (markup changed?); not saved`);
         continue;
       }
+      details.sourceUrl = opened; // the pipeline links the rose to the url that worked
       // Write-then-rename so an interrupted run never leaves a half-written file.
       fs.writeFileSync(file(id) + ".tmp", JSON.stringify(details, null, 2) + "\n");
       fs.renameSync(file(id) + ".tmp", file(id));

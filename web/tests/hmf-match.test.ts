@@ -13,7 +13,7 @@ describe("parseHmfUrl", () => {
     expect(parseHmfUrl("https://www.helpmefind.com/gardening/l.php?l=2.65539.2")).toEqual({
       key: "l:2.65539",
       id: null,
-      url: "https://www.helpmefind.com/gardening/l.php?l=2.65539",
+      url: "https://www.helpmefind.com/gardening/l.php?l=2.65539.2",
     });
     expect(parseHmfUrl("https://www.helpmefind.com/rose/l.php?l=2.69538")?.id).toBeNull();
   });
@@ -120,7 +120,7 @@ describe("matchRose", () => {
 
   it("keeps a url without an id for the l.php form", () => {
     const m = matchRose(q({}), [{ url: "https://www.helpmefind.com/gardening/l.php?l=2.69538.4", title: "Earth Angel Rose - HelpMeFind", snippet: "Kordes" }]);
-    expect(m).toMatchObject({ id: null, url: "https://www.helpmefind.com/gardening/l.php?l=2.69538", match_confidence: "exact" });
+    expect(m).toMatchObject({ id: null, url: "https://www.helpmefind.com/gardening/l.php?l=2.69538.4", match_confidence: "exact" });
   });
 
   it("treats a same-named rose by another breeder and year as not on HMF", () => {
@@ -144,7 +144,7 @@ describe("matchRose", () => {
       { url: "https://www.helpmefind.com/rose/l.php?l=2.69538.8", title: "Parfuma Earth Angel", snippet: "Floribunda. Tim Hermann Kordes (2003)." },
     ]);
     expect(m.candidates).toHaveLength(1);
-    expect(m).toMatchObject({ url: "https://www.helpmefind.com/gardening/l.php?l=2.69538", match_confidence: "exact", hmf_title: "Earth Angel" });
+    expect(m).toMatchObject({ url: "https://www.helpmefind.com/gardening/l.php?l=2.69538.4", match_confidence: "exact", hmf_title: "Earth Angel" });
   });
 
   it("matches a KSG entry that carries two names under either name", () => {

@@ -220,7 +220,7 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `apricola` | APRICOLA (Kordes, 2000, Floribunda) | 2.32155 | Misspelt in the catalogue; HMF 'Aprikola ®', apricot blend Floribunda. Identified by the user. |
 | `burgundy-panorosa` | BURGUNDY PANOROSA (Kordes, 2012, Hybrid Tea) | 2.67218 | HMF 'Burgundy Panarosa' (Tim Kordes), Hybrid Tea. Identified by the user. The catalogue lists it twice (p33 as Hybrid Tea, p79 as Shrub); `burgundy-panorosa-2` is merged into this entry (`merge_into` in `data/overrides.json`). |
 | `california-dreamin` | CALIFORNIA DREAMIN' (Meilland, 2009, Hybrid Tea) | 2.45618 | HMF 'California Dreamin' ™', Mouchotte, Hybrid Tea, mauve blend. Identified by the user. |
-| `carmousine` | CARMOUSINE (Laperriere, 1984, Hybrid Tea) | 2.39874 | Misspelt in the catalogue; HMF 'Carmoisine', Louis Laperrière, medium red Hybrid Tea. Identified by the user. |
+| `carmousine` | CARMOUSINE (Laperriere, 1984, Hybrid Tea) | 2.39874.2 | Misspelt in the catalogue; HMF 'Carmoisine', Louis Laperrière, medium red Hybrid Tea. Identified by the user. |
 | `carribean` | CARRIBEAN (Kordes, 1992, Hybrid Tea) | 2.979 | Misspelt in the catalogue; HMF 'Caribbean ™', Kordes, apricot blend Grandiflora. Identified by the user. |
 | `catherine-denevue` | CATHERINE DENEVUE (Meilland, 1981, Hybrid Tea) | 2.19688 | Misspelt in the catalogue; HMF 'Catherine Deneuve ®', Meilland, Hybrid Tea. Identified by the user. |
 | `brittania` | BRITTANIA (Fryer, 1998, Hybrid Tea) | 2.18162 | Misspelt or alternate name in the catalogue; HMF 'Britannia', Gareth Fryer, Hybrid Tea. Checked on the plant page. |

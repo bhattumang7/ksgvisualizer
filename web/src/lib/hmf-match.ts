@@ -48,6 +48,7 @@ const HMF_HOSTS = new Set(["helpmefind.com", "www.helpmefind.com"]);
 /**
  * Recognises an HMF plant page. HMF has two forms for one rose and their numbers differ:
  * `/rose/pl.php?n=<id>` (the id we store) and `/(rose|gardening)/l.php?l=2.<x>[.<tab>]` (url only, id unknown).
+ * The last number of an l.php code picks one of the plant's names. It stays in the url (some plants only open with it) but not in the key.
  * Photo (`l=21.`), breeder (`l=99.`) and every other page type return null.
  */
 export function parseHmfUrl(raw: string): { key: string; id: string | null; url: string } | null {
@@ -61,8 +62,8 @@ export function parseHmfUrl(raw: string): { key: string; id: string | null; url:
   if (!HMF_HOSTS.has(u.hostname)) return null;
   const n = /^\/rose\/pl\.php$/.test(u.pathname) ? /^\d{1,8}$/.exec(u.searchParams.get("n") ?? "") : null;
   if (n) return { key: `n:${n[0]}`, id: n[0], url: `https://www.helpmefind.com/rose/pl.php?n=${n[0]}` };
-  const l = /^\/(?:rose|gardening)\/l\.php$/.test(u.pathname) ? /^(2\.\d+)(?:\.\d+)?$/.exec(u.searchParams.get("l") ?? "") : null;
-  if (l) return { key: `l:${l[1]}`, id: null, url: `https://www.helpmefind.com/gardening/l.php?l=${l[1]}` };
+  const l = /^\/(?:rose|gardening)\/l\.php$/.test(u.pathname) ? /^(2\.\d+)(\.\d+)?$/.exec(u.searchParams.get("l") ?? "") : null;
+  if (l) return { key: `l:${l[1]}`, id: null, url: `https://www.helpmefind.com/gardening/l.php?l=${l[1]}${l[2] ?? ""}` };
   return null;
 }
 

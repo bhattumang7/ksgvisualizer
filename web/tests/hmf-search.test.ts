@@ -36,7 +36,7 @@ describe("hmf search page", () => {
 
   it("matches Earth Angel (KSG: Kor, 2015) to the one plant behind both rows", () => {
     const m = matchRose({ name: "EARTH ANGEL", year: 2015, cls: "Floribunda", breeders: breederTerms("Kor", "W. Kordes' Söhne") }, parseSearchRows(html));
-    expect(m).toMatchObject({ match_confidence: "exact", hmf_title: "Earth Angel", url: "https://www.helpmefind.com/gardening/l.php?l=2.69538" });
+    expect(m).toMatchObject({ match_confidence: "exact", hmf_title: "Earth Angel", url: "https://www.helpmefind.com/gardening/l.php?l=2.69538.4" });
     expect(m.candidates).toHaveLength(1);
   });
 });

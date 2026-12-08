@@ -91,6 +91,14 @@ def hmf_colour(hmf: dict) -> str | None:
     return json.loads(path.read_text()).get("colour") if key and path.exists() else None
 
 
+def hmf_opened_url(hmf: dict) -> str | None:
+    """A bare l.php link means name .0, which some plants lack: use the url the saved snapshot was opened with."""
+    m = re.search(r"/l\.php\?l=(2\.\d+)$", hmf.get("url") or "")
+    path = DATA / "hmf" / f"{m[1]}.json" if m else None
+    opened = json.loads(path.read_text()).get("sourceUrl") if path and path.exists() else None
+    return opened if opened and opened.startswith(f"{hmf['url']}.") else hmf.get("url")
+
+
 def colour_group(text: str) -> str | None:
     t = text.lower()
     if MULTI_RE.search(t):
@@ -201,6 +209,8 @@ def build():
     for r in roses:
         o = overrides.get(r["id"], {})
         r.update(o)
+        if r["hmf"].get("url"):
+            r["hmf"] = {**r["hmf"], "url": hmf_opened_url(r["hmf"])}
         # after the overrides, because they decide which HMF plant the rose is
         if "colour_group" not in o and r["colour_group"] is None:
             r["colour_group"] = hmf_colour_group(hmf_colour(r["hmf"]))
