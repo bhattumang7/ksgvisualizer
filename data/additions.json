@@ -294,8 +294,8 @@
   "breeder_raw": "G-Rose",
   "year": null,
   "colour_text": "Lilac",
-  "fragrance": null,
-  "description": "Lilac rose from G-Rose of Korea. Taken from a FloralDaily trade article, not confirmed as the plant KSG sells.",
+  "fragrance": "light fragrance",
+  "description": "Lilac rose from G-Rose of Korea with cup-shaped double blooms of 10-12 cm. Taken from FloralDaily and a Rose Explosion listing, not confirmed as the plant KSG sells.",
   "price_inr": null,
   "hmf": {
    "id": null,
@@ -309,9 +309,9 @@
   "class": null,
   "breeder_raw": null,
   "year": null,
-  "colour_text": "",
-  "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "colour_text": "White",
+  "fragrance": "delicate fragrance",
+  "description": "White spray rose with elegant wavy petals. Taken from a Voorn Roses listing, not confirmed as the plant KSG sells.",
   "price_inr": null,
   "hmf": {
    "id": null,
@@ -322,17 +322,17 @@
  {
   "id": "capri",
   "ksg_name": "CAPRI",
-  "class": null,
-  "breeder_raw": null,
-  "year": null,
-  "colour_text": "",
-  "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "class": "Hybrid Tea",
+  "breeder_raw": "Tantau",
+  "year": 2008,
+  "colour_text": "Apricot, orange shading",
+  "fragrance": "strong, apricot or peach, honey fragrance",
+  "description": "Apricot, orange shading. Strong, apricot or peach, honey fragrance. Average diameter 3.5\". Medium to large, very full (41+ petals), old-fashioned bloom form. Blooms in flushes throughout the season.",
   "price_inr": null,
   "hmf": {
    "id": null,
    "url": "https://www.helpmefind.com/gardening/l.php?l=2.70975",
-   "match_confidence": "fuzzy"
+   "match_confidence": "manual"
   }
  },
  {
@@ -690,17 +690,17 @@
  {
   "id": "lampion",
   "ksg_name": "LAMPION",
-  "class": null,
-  "breeder_raw": null,
-  "year": null,
+  "class": "Floribunda",
+  "breeder_raw": "Tantau",
+  "year": 2006,
   "colour_text": "",
   "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "description": "Yellow, red outer petals. None / no fragrance. Average diameter 2.25\". Medium, very double, in small clusters, globular bloom form. Blooms in flushes throughout the season.",
   "price_inr": null,
   "hmf": {
    "id": null,
    "url": "https://www.helpmefind.com/gardening/l.php?l=2.67225",
-   "match_confidence": "fuzzy"
+   "match_confidence": "manual"
   }
  },
  {
@@ -836,10 +836,10 @@
   "ksg_name": "RED APPLE",
   "class": null,
   "breeder_raw": null,
-  "year": null,
-  "colour_text": "",
-  "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "year": 2009,
+  "colour_text": "Red",
+  "fragrance": "light fragrance",
+  "description": "Japanese cut and shrub rose with densely layered red blooms of 8-10 cm. Taken from Rosesplant and Rose Explosion listings, not confirmed as the plant KSG sells.",
   "price_inr": null,
   "hmf": {
    "id": null,
@@ -981,9 +981,9 @@
   "class": null,
   "breeder_raw": null,
   "year": null,
-  "colour_text": "",
+  "colour_text": "White, yellow undertones",
   "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "description": "Garden-type cut rose with medium white blooms and no scent. Taken from a Sierra Flower Finder listing, not confirmed as the plant KSG sells.",
   "price_inr": null,
   "hmf": {
    "id": null,
@@ -1154,17 +1154,17 @@
  {
   "id": "mon-coeur",
   "ksg_name": "MON COEUR",
-  "class": null,
-  "breeder_raw": null,
-  "year": null,
-  "colour_text": "",
-  "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "class": "Shrub",
+  "breeder_raw": "Kimura",
+  "year": 2012,
+  "colour_text": "Rose-pink, lighter edges",
+  "fragrance": "moderate, damask, musk fragrance",
+  "description": "Rose-pink, lighter edges. Moderate, damask, musk fragrance. Average diameter 4\". Medium, very full (41+ petals), cupped bloom form. Blooms in flushes throughout the season.",
   "price_inr": 450,
   "hmf": {
    "id": null,
    "url": "https://www.helpmefind.com/gardening/l.php?l=2.73483",
-   "match_confidence": "fuzzy"
+   "match_confidence": "manual"
   }
  },
  {
@@ -1188,15 +1188,15 @@
   "ksg_name": "LORI",
   "class": null,
   "breeder_raw": null,
-  "year": null,
-  "colour_text": "",
+  "year": 2011,
+  "colour_text": "Tea tones, pink to orange",
   "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "description": "Japanese shrub and cut rose with flat, layered blooms of 5-7 cm that change colour with the season. Taken from a Rosesplant listing, not confirmed as the plant KSG sells.",
   "price_inr": 450,
   "hmf": {
    "id": null,
-   "url": "https://www.helpmefind.com/gardening/l.php?l=2.47383",
-   "match_confidence": "fuzzy"
+   "url": null,
+   "match_confidence": "none"
   }
  },
  {
@@ -1347,11 +1347,11 @@
   "id": "dracula-kiss",
   "ksg_name": "DRACULA KISS",
   "class": null,
-  "breeder_raw": null,
-  "year": null,
-  "colour_text": "",
-  "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "breeder_raw": "Grandiflora",
+  "year": 2019,
+  "colour_text": "Deep red",
+  "fragrance": "light fragrance",
+  "description": "Australian cut rose, sold as Dracula's Kiss, with cup-shaped deep red blooms of 8-10 cm and slightly ruffled petals. Taken from a Rose Explosion listing and Grandiflora Roses, not confirmed as the plant KSG sells.",
   "price_inr": 450,
   "hmf": {
    "id": null,
@@ -1419,40 +1419,40 @@
   "price_inr": 450,
   "hmf": {
    "id": null,
-   "url": null,
-   "match_confidence": "none"
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.39728",
+   "match_confidence": "fuzzy"
   }
  },
  {
   "id": "voyage",
   "ksg_name": "VOYAGE",
-  "class": null,
-  "breeder_raw": null,
+  "class": "Hybrid Tea",
+  "breeder_raw": "Tantau",
   "year": null,
-  "colour_text": "",
-  "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "colour_text": "Pink",
+  "fragrance": "moderate fragrance",
+  "description": "Pink. Moderate fragrance. Average diameter 4.25\". Large, full (26-40 petals), globular, old-fashioned, quartered bloom form. Blooms in flushes throughout the season.",
   "price_inr": 450,
   "hmf": {
    "id": null,
    "url": "https://www.helpmefind.com/gardening/l.php?l=2.69552",
-   "match_confidence": "fuzzy"
+   "match_confidence": "manual"
   }
  },
  {
   "id": "plume",
   "ksg_name": "PLUME",
-  "class": null,
-  "breeder_raw": null,
-  "year": null,
-  "colour_text": "",
-  "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "class": "Floribunda",
+  "breeder_raw": "Kawamoto",
+  "year": 2014,
+  "colour_text": "Light pink, lighter center, yellow undertones",
+  "fragrance": "moderate, damask fragrance",
+  "description": "Light pink, lighter center, yellow undertones. Moderate, damask fragrance. Medium, full (26-40 petals), cupped bloom form. Blooms in flushes throughout the season.",
   "price_inr": 450,
   "hmf": {
    "id": null,
    "url": "https://www.helpmefind.com/gardening/l.php?l=2.77778",
-   "match_confidence": "fuzzy"
+   "match_confidence": "manual"
   }
  },
  {
