@@ -170,7 +170,7 @@
   "abigail": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.17128",
+      "url": "https://www.helpmefind.com/gardening/l.php?l=2.17128.2",
       "match_confidence": "manual"
     }
   },
@@ -1930,7 +1930,7 @@
   "joquina-munoz": {
     "hmf": {
       "id": null,
-      "url": "https://www.helpmefind.com/gardening/l.php?l=2.19735",
+      "url": "https://www.helpmefind.com/gardening/l.php?l=2.19735.1",
       "match_confidence": "manual"
     }
   },
@@ -2720,5 +2720,12 @@
   },
   "pine-dream": {
     "price_inr": 450
+  },
+  "the-cheshire-regiment": {
+    "hmf": {
+      "id": null,
+      "url": "https://www.helpmefind.com/gardening/l.php?l=2.16834.2",
+      "match_confidence": "exact"
+    }
   }
 }

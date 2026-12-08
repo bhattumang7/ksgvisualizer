@@ -214,7 +214,7 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `clg-perinnial-blue` | CLG.PERINNIAL BLUE (Menring, 2004), Climber | 2.41412 | Searched without the CLG. prefix, class Climber. HMF: Perennial Blue ®, Mehring, Large-Flowered Climber (spelling). |
 | `clg-soliel-vertical` | CLG.SOLIEL VERTICAL (Delbard, 2010), Climber | 2.43670 | Searched without the CLG. prefix, class Climber. HMF: 'DELsar', Delbard 2007, yellow; HMF redirects 'Soleil Vertical' (spelling). |
 | `clg-fancy-ruffles` | CLG.FANCY RUFFLES (Interplant), Climber | 2.96344 | Searched without the CLG. prefix, class Climber. HMF: Fancy Ruffle, Climber (spelling). |
-| `abigail` | ABIGAIL (Tantau, 1992, Floribunda) | 2.17128 | Spelling variant: HMF 'Abigaile ®' (TANelaigib), Hans Jürgen Evers for Rosen-Tantau (Germany, 1988), Floribunda, pink blend; Tantau's note says Abigaile is the correct name. KSG: Silver pink and deep carmine. |
+| `abigail` | ABIGAIL (Tantau, 1992, Floribunda) | 2.17128.2 | Spelling variant: HMF 'Abigaile ®' (TANelaigib), Hans Jürgen Evers for Rosen-Tantau (Germany, 1988), Floribunda, pink blend; Tantau's note says Abigaile is the correct name. KSG: Silver pink and deep carmine. |
 | `agnes-bernaur` | AGNES BERNAUR (Kordes, 1989, Hybrid Tea) | 2.81 | Misspelt in the catalogue; HMF 'Agnes Bernauer', Kordes, light pink Hybrid Tea. Identified by the user. |
 | `alderly-park` | ALDERLY PARK (Fryer, 2007, Floribunda) | 2.43494 | Misspelt in the catalogue; HMF 'Alderley Park', Gareth Fryer, light pink Floribunda. Identified by the user. |
 | `apricola` | APRICOLA (Kordes, 2000, Floribunda) | 2.32155 | Misspelt in the catalogue; HMF 'Aprikola ®', apricot blend Floribunda. Identified by the user. |
@@ -257,7 +257,7 @@ Every rose in `data/overrides.json` with an `hmf` entry, with the reason. Facts 
 | `impertrice-farah` | IMPERTRICE FARAH (Delbard, 1992, Hybrid Tea) | 2.3376 | Misspelt or alternate name in the catalogue; HMF 'Impératrice Farah ®', see HMF page, Hybrid Tea. Checked on the plant page. |
 | `ingrid-bergmann` | INGRID BERGMANN (Poulson, 1986, Hybrid Tea) | 2.3389 | Misspelt or alternate name in the catalogue; HMF 'Ingrid Bergman ®', see HMF page, Hybrid Tea. Checked on the plant page. |
 | `jardenero-ortiz` | JARDENERO ORTIZ (Dot, 1969, Hybrid Tea) | 2.39949 | Misspelt or alternate name in the catalogue; HMF 'Jardinero Ortiz', Simon (Simó) Dot (Spain, before 1969), Hybrid Tea. Checked on the plant page. |
-| `joquina-munoz` | JOQUINA MUNOZ (Dot, 1960, Hybrid Tea) | 2.19735 | Misspelt or alternate name in the catalogue; HMF 'Rose Search', see HMF page, . Checked on the plant page. |
+| `joquina-munoz` | JOQUINA MUNOZ (Dot, 1960, Hybrid Tea) | 2.19735.1 | Misspelt or alternate name in the catalogue; HMF 'Rose Search', see HMF page, . Checked on the plant page. |
 | `just-joey` | JUST JOEY (Cant, 1974, Hybrid Tea) | 2.3564 | Misspelt or alternate name in the catalogue; HMF 'Just Joey', see HMF page, Hybrid Tea. Checked on the plant page. |
 | `kupfer-konigin` | KUPFER KONIGIN (Kordes, 1966, Hybrid Tea) | 2.36775 | Misspelt or alternate name in the catalogue; HMF 'Kupferkönigin ™', see HMF page, Hybrid Tea. Checked on the plant page. |
 | `la-rose-petit-prince` | LA ROSE PETIT PRINCE (Delbard, 2009, Hybrid Tea) | 2.47328 | Misspelt or alternate name in the catalogue; HMF 'La du Petit Prince', see HMF page, Floribunda, Hybrid Tea. Checked on the plant page. |
