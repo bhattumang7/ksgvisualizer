@@ -11,6 +11,8 @@ A searchable, filterable, mobile-friendly catalogue of the roses sold by **K.S.G
 
 KSG extraction is done: `python -m pipeline.run` (venv in `pipeline/.venv`) writes `data/raw/entries.json`, `data/roses.json`, `data/breeders.json` and `data/review/extraction-report.md` (1,262 entries; 1,261 roses after merging a duplicate). HMF matching is done: `pnpm hmf-search` (see `docs/matching.md`) searched every name, and the fuzzy matches were checked by hand against each plant page (827 exact, 343 decided by hand, 88 none, 3 fuzzy, every decision logged in `data/review/hmf-decisions.md`). Roses the matcher can't settle are listed in `data/review/hmf-matches.csv`; resolve them with `pnpm hmf-decide ROSE_ID <hmf url | --none | --undo>` in `web/` (writes `data/overrides.json`, see "Resolving what the matcher could not" in `docs/matching.md`). Never hard-code specific roses in the matcher; hand decisions are data.
 
+Roses KSG sells that are not in the PDF (2026 new varieties list) live in `data/additions.json`, which the pipeline appends to `roses.json` (`ksg_page: null`, `is_new: true`). Their HMF links are set in that file, not in `hmf-matches.json`.
+
 ## Core rules
 
 - **The PDF is read-only.** Never modify it.

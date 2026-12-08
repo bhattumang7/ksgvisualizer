@@ -105,6 +105,13 @@
   "indian": null
  },
  {
+  "id": "barden",
+  "ksg_name": "Barden",
+  "name": "Barden",
+  "country": null,
+  "indian": null
+ },
+ {
   "id": "barni",
   "ksg_name": "Barni",
   "name": "Barni",
@@ -346,6 +353,13 @@
   "id": "cowlishaw",
   "ksg_name": "Cowlishaw",
   "name": "Cowlishaw",
+  "country": null,
+  "indian": null
+ },
+ {
+  "id": "d-thomas",
+  "ksg_name": "D. Thomas",
+  "name": "D. Thomas",
   "country": null,
   "indian": null
  },
@@ -679,6 +693,13 @@
   "indian": null
  },
  {
+  "id": "jiang-zhengzhi",
+  "ksg_name": "Jiang Zhengzhi",
+  "name": "Jiang Zhengzhi",
+  "country": null,
+  "indian": null
+ },
+ {
   "id": "jolly",
   "ksg_name": "Jolly",
   "name": "Jolly",
@@ -719,6 +740,13 @@
   "name": "Kasturi & Sriram(KSG Son)",
   "country": "IN",
   "indian": true
+ },
+ {
+  "id": "kawamoto",
+  "ksg_name": "Kawamoto",
+  "name": "Kawamoto",
+  "country": null,
+  "indian": null
  },
  {
   "id": "kei",
@@ -910,6 +938,13 @@
   "indian": null
  },
  {
+  "id": "massad",
+  "ksg_name": "Massad",
+  "name": "Massad",
+  "country": null,
+  "indian": null
+ },
+ {
   "id": "mathew",
   "ksg_name": "Mathew",
   "name": "Mathew",
@@ -920,6 +955,13 @@
   "id": "matthews",
   "ksg_name": "Matthews",
   "name": "Matthews",
+  "country": null,
+  "indian": null
+ },
+ {
+  "id": "mccann",
+  "ksg_name": "McCann",
+  "name": "McCann",
   "country": null,
   "indian": null
  },
@@ -1151,6 +1193,13 @@
   "id": "ramson",
   "ksg_name": "Ramson",
   "name": "Ramson",
+  "country": null,
+  "indian": null
+ },
+ {
+  "id": "rawlins",
+  "ksg_name": "Rawlins",
+  "name": "Rawlins",
   "country": null,
   "indian": null
  },

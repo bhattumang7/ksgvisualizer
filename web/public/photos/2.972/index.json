@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.972",
+  "fetchedAt": "2026-12-08T19:03:15.713Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.443842",
+      "credit": "vadr",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4907910"
+    },
+    {
+      "file": "2.webp",
+      "width": 800,
+      "height": 450,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.409570",
+      "credit": "Maritta",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4896867"
+    },
+    {
+      "file": "3.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.443705",
+      "credit": "vadr",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4907910"
+    },
+    {
+      "file": "4.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.403106",
+      "credit": "ydpgm-dashen",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.881355"
+    }
+  ]
+}

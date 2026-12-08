@@ -7,6 +7,8 @@ EXPECTED = {"Hybrid Tea": 757, "Floribunda": 270, "Miniature": 60, "Climber": 55
 
 
 def write_report(roses, review):
+    # additions (no PDF page) are not part of the extraction
+    roses = [r for r in roses if r["ksg_page"] is not None]
     counts = collections.Counter(r["class"] for r in roses)
     names = collections.Counter(r["ksg_name"] for r in roses)
     lines = ["# Extraction report", "", f"Total entries: **{len(roses)}** (docs expected ~{sum(EXPECTED.values())})", "",

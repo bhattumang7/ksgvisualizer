@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.37531",
+  "fetchedAt": "2026-12-08T19:11:52.961Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.461610",
+      "credit": "B_Zone6a",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4901507"
+    },
+    {
+      "file": "2.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.451790",
+      "credit": "cgurtler",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4907385"
+    },
+    {
+      "file": "3.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.461602",
+      "credit": "B_Zone6a",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4901507"
+    },
+    {
+      "file": "4.webp",
+      "width": 800,
+      "height": 613,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.436985",
+      "credit": "Beth's Northern CA Rose Garden",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.5792"
+    }
+  ]
+}

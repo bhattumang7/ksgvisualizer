@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.21",
+  "fetchedAt": "2026-12-08T19:14:39.688Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.461619",
+      "credit": "B_Zone6a",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4901507"
+    },
+    {
+      "file": "2.webp",
+      "width": 343,
+      "height": 494,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.458798",
+      "credit": "jedmar",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.101610"
+    },
+    {
+      "file": "3.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.461618",
+      "credit": "B_Zone6a",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4901507"
+    },
+    {
+      "file": "4.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.455844",
+      "credit": "StrawChicago heavy clay zone 5",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.744145"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.5462",
+  "fetchedAt": "2026-12-08T19:04:03.534Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 370,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.451034",
+      "credit": "Lisa G",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4908991"
+    },
+    {
+      "file": "2.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.425280",
+      "credit": "rosefern",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4899511"
+    },
+    {
+      "file": "3.webp",
+      "width": 640,
+      "height": 480,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.450897",
+      "credit": "Lisa G",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4908991"
+    },
+    {
+      "file": "4.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.425279",
+      "credit": "rosefern",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4899511"
+    }
+  ]
+}

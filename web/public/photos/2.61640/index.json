@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.61640",
+  "fetchedAt": "2026-12-08T19:05:26.772Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.232958",
+      "credit": "quendery",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.965521"
+    },
+    {
+      "file": "2.webp",
+      "width": 800,
+      "height": 533,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.232344",
+      "credit": "galusik / Vasilieva Galina",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4878637"
+    },
+    {
+      "file": "3.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.232957",
+      "credit": "quendery",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.965521"
+    },
+    {
+      "file": "4.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.216231",
+      "credit": "Rosana",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.202299"
+    }
+  ]
+}

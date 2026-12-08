@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.1839",
+  "fetchedAt": "2026-12-08T19:01:38.075Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.461608",
+      "credit": "B_Zone6a",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4901507"
+    },
+    {
+      "file": "2.webp",
+      "width": 534,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.455738",
+      "credit": "Elestrial's Garden",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4906788"
+    },
+    {
+      "file": "3.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.461604",
+      "credit": "B_Zone6a",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4901507"
+    },
+    {
+      "file": "4.webp",
+      "width": 534,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.455699",
+      "credit": "Elestrial's Garden",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4906788"
+    }
+  ]
+}

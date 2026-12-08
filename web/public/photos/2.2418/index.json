@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.2418",
+  "fetchedAt": "2026-12-08T18:58:51.036Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 457,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.459352",
+      "credit": "Earth Angel Flower Farm",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4906769"
+    },
+    {
+      "file": "2.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.445316",
+      "credit": "Juan_Rosa",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4902618"
+    },
+    {
+      "file": "3.webp",
+      "width": 404,
+      "height": 526,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.458087",
+      "credit": "jedmar",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.101610"
+    },
+    {
+      "file": "4.webp",
+      "width": 745,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.444975",
+      "credit": "Huyustus",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4901866"
+    }
+  ]
+}

@@ -35,11 +35,13 @@ export default async function RosePage({ params }: Readonly<PageProps<"/rose/[id
   const hmfUrl = verified ? rose.hmf.url : null;
   const storedPhotos = snapshotKey ? loadStoredPhotos(snapshotKey) : null;
   const hmf = snapshotKey ? loadHmfDetails(snapshotKey) : null;
+  // Roses added from data/additions.json are not in the PDF.
+  const fromNewList = rose.is_new && rose.ksg_page === null;
   const facts: [string, React.ReactNode][] = [
-    ["Section", rose.class],
+    ["Section", rose.class ?? "Not listed"],
     ["Breeder", rose.breeder_id ? <Link className="underline" href={`/breeder/${rose.breeder_id}`}>{rose.breeder_name}</Link> : (rose.breeder_name ?? "Not listed")],
     ["Year", rose.year ?? rose.year_raw ?? "Not listed"],
-    ["Colour (KSG)", rose.colour_text || "Not listed"],
+    [fromNewList ? "Colour" : "Colour (KSG)", rose.colour_text || "Not listed"],
     ...(hmf?.colour ? ([["Colour (HMF)", hmf.colour]] as [string, React.ReactNode][]) : []),
     ["Fragrance", hmf?.fragrance ?? rose.fragrance ?? "Not noted"],
     ...(hmf?.rows.Habit ? ([["Habit", hmf.rows.Habit]] as [string, React.ReactNode][]) : []),
@@ -81,7 +83,11 @@ export default async function RosePage({ params }: Readonly<PageProps<"/rose/[id
           </div>
         ))}
       </dl>
-      <p className="mt-3 text-xs text-muted">Details from the KSG catalogue 2024{rose.ksg_page ? `, page ${rose.ksg_page}` : ""}.</p>
+      <p className="mt-3 text-xs text-muted">
+        {fromNewList
+          ? `From KSG's new varieties list (2026).${verified ? " Rose details from HelpMeFind." : ""}`
+          : `Details from the KSG catalogue 2024${rose.ksg_page ? `, page ${rose.ksg_page}` : ""}.`}
+      </p>
     </main>
   );
 }

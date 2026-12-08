@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.42126",
+  "fetchedAt": "2026-12-08T19:08:40.260Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 471,
+      "height": 643,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.461183",
+      "credit": "jedmar",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.101610"
+    },
+    {
+      "file": "2.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.330537",
+      "credit": "Rideau Rose Lad",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.1846"
+    },
+    {
+      "file": "3.webp",
+      "width": 436,
+      "height": 598,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.461182",
+      "credit": "jedmar",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.101610"
+    },
+    {
+      "file": "4.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.330535",
+      "credit": "Rideau Rose Lad",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.1846"
+    }
+  ]
+}

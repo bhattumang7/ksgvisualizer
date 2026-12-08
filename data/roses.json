@@ -14197,7 +14197,7 @@
   "colour_group": null,
   "fragrance": null,
   "description": "Unusual bronze brown.Shapely, lasting, good for cutting, disease resistant.",
-  "price_inr": 300,
+  "price_inr": 450,
   "ksg_page": 47,
   "hmf": {
    "id": null,
@@ -35625,6 +35625,2694 @@
    "id": null,
    "url": "https://www.helpmefind.com/gardening/l.php?l=2.2563",
    "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "claire-austin",
+  "ksg_name": "CLAIRE AUSTIN",
+  "canonical_name": "CLAIRE AUSTIN",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 1999,
+  "awards": [],
+  "colour_text": "White",
+  "colour_group": "white",
+  "fragrance": "strong, myrrh, vanilla fragrance",
+  "description": "White. Strong, myrrh, vanilla fragrance. up to 120 petals. Average diameter 3.5\". Large, very full (41+ petals), in small clusters, globular, quartered bloom form. Blooms in flushes throughout the season. Rounded buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.44031",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "bishops-castle",
+  "ksg_name": "BISHOP'S CASTLE",
+  "canonical_name": "BISHOP'S CASTLE",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2005,
+  "awards": [],
+  "colour_text": "Rose-pink, light yellow undertones",
+  "colour_group": "pink",
+  "fragrance": "strong, old rose, spice fragrance",
+  "description": "Rose-pink, light yellow undertones. Raspberry pink. Strong, old rose, spice fragrance. up to 80 petals. Average diameter 2.5\". Medium, very full (41+ petals), in small clusters, cupped bloom form. Blooms in flushes throughout the season. Pointed, ovoid buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.40809",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "william-catherine",
+  "ksg_name": "WILLIAM & CATHERINE",
+  "canonical_name": "WILLIAM & CATHERINE",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2010,
+  "awards": [],
+  "colour_text": "Light apricot, ages to white",
+  "colour_group": "white",
+  "fragrance": "moderate, myrrh fragrance",
+  "description": "Light apricot, ages to white . Moderate, myrrh fragrance. Very full (41+ petals), button-eye, cupped bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.65661",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "munstead-wood",
+  "ksg_name": "MUNSTEAD WOOD",
+  "canonical_name": "MUNSTEAD WOOD",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 1999,
+  "awards": [],
+  "colour_text": "Dark red",
+  "colour_group": "red",
+  "fragrance": "strong, old rose fragrance",
+  "description": "Dark red. Strong, old rose fragrance. 70 to 75 petals. Average diameter 3.75\". Medium, very full (41+ petals), cluster-flowered, in small clusters, globular, old-fashioned, reflexed bloom form. Blooms in flushes throughout the season.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.43535",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "kate",
+  "ksg_name": "KATE",
+  "canonical_name": "KATE",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2004,
+  "awards": [],
+  "colour_text": "Fuchsia / magenta - pink, yellow undertones, ages to purple",
+  "colour_group": "pink",
+  "fragrance": "geranium, raspberry, rose fragrance",
+  "description": "Fuchsia / magenta - pink, yellow undertones, ages to purple . Geranium, raspberry, rose fragrance. up to 65 petals. Average diameter 4\". Large, very full (41+ petals), borne mostly solitary, in small clusters, cupped-to-flat bloom form. Continuous (perpetual) bloom throughout the season. Long, pointed, ovoid buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.79581",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "royal-jubilee",
+  "ksg_name": "ROYAL JUBILEE",
+  "canonical_name": "ROYAL JUBILEE",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2012,
+  "awards": [],
+  "colour_text": "Pink",
+  "colour_group": "pink",
+  "fragrance": "strong, fruity fragrance",
+  "description": "Pink. Strong, fruity fragrance. Double (17-25 petals), globular bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.67034",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "the-ancient-mariner",
+  "ksg_name": "THE ANCIENT MARINER",
+  "canonical_name": "THE ANCIENT MARINER",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2011,
+  "awards": [],
+  "colour_text": "Pink, lighter edges",
+  "colour_group": "pink",
+  "fragrance": "strong, myrrh fragrance",
+  "description": "Pink, lighter edges. Strong, myrrh fragrance. up to 160 petals. Average diameter 3.5\". Large, very full (41+ petals), cluster-flowered, cupped bloom form. Blooms in flushes throughout the season. Wide oval buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.72795",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "asma-sharifa",
+  "ksg_name": "ASMA SHARIFA",
+  "canonical_name": "ASMA SHARIFA",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 1989,
+  "awards": [],
+  "colour_text": "Blush, cream edges, ages to white",
+  "colour_group": "white",
+  "fragrance": "moderate, opinions vary fragrance",
+  "description": "Blush, cream edges, ages to white . Moderate, opinions vary fragrance. 90 petals. Average diameter 3.5\". Medium to large, very full (41+ petals), borne mostly solitary, cluster-flowered, in small clusters, cupped, rosette bloom form. Blooms in flushes throughout the season. Rounded buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.2418",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "vanessa-bell",
+  "ksg_name": "VANESSA BELL",
+  "canonical_name": "VANESSA BELL",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2009,
+  "awards": [],
+  "colour_text": "Lemon-yellow, white edges",
+  "colour_group": "yellow",
+  "fragrance": "moderate, honey, lemon fragrance",
+  "description": "Lemon-yellow, white edges. Pink-tinged buds. Moderate, honey, lemon fragrance. up to 30 petals. Average diameter 2.25\". Medium, full (26-40 petals), in large clusters, cupped, globular, rounded bloom form. Continuous (perpetual) bloom throughout the season. Rounded buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.78356",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "tess",
+  "ksg_name": "TESS",
+  "canonical_name": "TESS",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2007,
+  "awards": [],
+  "colour_text": "Dark red",
+  "colour_group": "red",
+  "fragrance": null,
+  "description": "Dark red. None to mild, tea fragrance. up to 120 petals. Average diameter 2.75\". Medium, very full (41+ petals), borne mostly solitary, in small clusters, cupped-to-flat, quartered bloom form. Continuous (perpetual) bloom throughout the season. Pointed, ovoid buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.79582",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "teasing-georgia",
+  "ksg_name": "TEASING GEORGIA",
+  "canonical_name": "TEASING GEORGIA",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 1987,
+  "awards": [],
+  "colour_text": "Yellow, apricot shading, light yellow edges",
+  "colour_group": "yellow",
+  "fragrance": "moderate fragrance",
+  "description": "Yellow, apricot shading, light yellow edges. Moderate fragrance. Average diameter 3.25\". Medium to large, very full (41+ petals), borne mostly solitary, cupped bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.18152",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "keira",
+  "ksg_name": "KEIRA",
+  "canonical_name": "KEIRA",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2002,
+  "awards": [],
+  "colour_text": "Cream, blush edges",
+  "colour_group": "white",
+  "fragrance": "myrrh fragrance",
+  "description": "Cream, blush edges. Myrrh fragrance. 100 to 110 petals. Average diameter 3.5\". Medium to large, very full (41+ petals), borne mostly solitary, cupped, rounded bloom form. Blooms in flushes throughout the season. Pointed, ovoid buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.66935",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "carey",
+  "ksg_name": "CAREY",
+  "canonical_name": "CAREY",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2011,
+  "awards": [],
+  "colour_text": "Pink",
+  "colour_group": "pink",
+  "fragrance": "moderate, rose fragrance",
+  "description": "Pink. Moderate, rose fragrance. up to 92 petals. Average diameter 3.5\". Medium to large, very full (41+ petals), cupped, quartered bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.78480",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "beatrice",
+  "ksg_name": "BEATRICE",
+  "canonical_name": "BEATRICE",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2008,
+  "awards": [],
+  "colour_text": "Yellow and pink, white edges",
+  "colour_group": "pink",
+  "fragrance": "strong, fruity, honey, lilac fragrance",
+  "description": "Yellow and pink, white edges. Strong, fruity, honey, lilac fragrance. up to 83 petals. Average diameter 4\". Large, very full (41+ petals), borne mostly solitary, cupped, quartered, reflexed bloom form. Blooms in flushes throughout the season. Pointed, ovoid buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.78481",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "graham-thomas",
+  "ksg_name": "GRAHAM THOMAS",
+  "canonical_name": "GRAHAM THOMAS",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 1983,
+  "awards": [],
+  "colour_text": "Deep yellow",
+  "colour_group": "yellow",
+  "fragrance": "strong, tea fragrance",
+  "description": "Deep yellow. Strong, tea fragrance. 35 petals. Average diameter 3.5\". Large, full (26-40 petals) bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.1839",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "alissar-princess-of-phoenicia",
+  "ksg_name": "ALISSAR, PRINCESS OF PHOENICIA",
+  "canonical_name": "ALISSAR, PRINCESS OF PHOENICIA",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Harkness",
+  "breeder_id": "harkness",
+  "year_raw": null,
+  "year": 2009,
+  "awards": [],
+  "colour_text": "Cream, ruby-red center, ages to deep pink",
+  "colour_group": "white",
+  "fragrance": "moderate fragrance",
+  "description": "Cream, ruby-red center, ages to deep pink . Crimson buds. Moderate fragrance. up to 10 petals. Average diameter 2.5\". Medium, semi-double (9-16 petals), borne mostly solitary bloom form. Occasional repeat later in the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.61024",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "aquarell",
+  "ksg_name": "AQUARELL",
+  "canonical_name": "AQUARELL",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": "Tantau",
+  "breeder_id": "tantau",
+  "year_raw": null,
+  "year": 1999,
+  "awards": [],
+  "colour_text": "Yellow, peach edges",
+  "colour_group": "yellow",
+  "fragrance": "strong, citrus, opinions vary fragrance",
+  "description": "Yellow, peach edges. Soft yellow washed with orange peach at the petal edges. Strong, citrus, opinions vary fragrance. Average diameter 4.25\". Very large, borne mostly solitary, in small clusters, classic hybrid tea, high-centered bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.27218",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "blue-moon-stone",
+  "ksg_name": "BLUE MOON STONE",
+  "canonical_name": "BLUE MOON STONE",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Kawamoto",
+  "breeder_id": "kawamoto",
+  "year_raw": null,
+  "year": 2020,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": "strong, sweet fragrance",
+  "description": "Lilac, cream shading, light green outer petals. Strong, sweet fragrance. Small to medium, very full (41+ petals), in small clusters, button-eye, rosette bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.86187",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "bounty-way",
+  "ksg_name": "BOUNTY WAY",
+  "canonical_name": "BOUNTY WAY",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "bridal-flow",
+  "ksg_name": "BRIDAL FLOW",
+  "canonical_name": "BRIDAL FLOW",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "capri",
+  "ksg_name": "CAPRI",
+  "canonical_name": "CAPRI",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.70975",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "cardinal-hume",
+  "ksg_name": "CARDINAL HUME",
+  "canonical_name": "CARDINAL HUME",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Harkness",
+  "breeder_id": "harkness",
+  "year_raw": null,
+  "year": 1982,
+  "awards": [],
+  "colour_text": "Violet-red",
+  "colour_group": "red",
+  "fragrance": "strong, cinnamon, fruity fragrance",
+  "description": "Violet-red. Strong, cinnamon, fruity fragrance. 31 petals. Average diameter 3\". Small, full (26-40 petals), cluster-flowered, in small clusters bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.972",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "charles-de-nervaux",
+  "ksg_name": "CHARLES DE NERVAUX",
+  "canonical_name": "CHARLES DE NERVAUX",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Massad",
+  "breeder_id": "massad",
+  "year_raw": null,
+  "year": 2007,
+  "awards": [],
+  "colour_text": "Cream, apricot shading",
+  "colour_group": "white",
+  "fragrance": "strong, citrus, myrrh fragrance",
+  "description": "Cream, apricot shading. Strong, citrus, myrrh fragrance. Average diameter 3.25\". Medium to large, full (26-40 petals), quartered bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.57988",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "clg-rosarium-uetersen",
+  "ksg_name": "CLG.ROSARIUM UETERSEN",
+  "canonical_name": "CLG.ROSARIUM UETERSEN",
+  "is_new": true,
+  "class": "Climber",
+  "breeder_raw": "Kordes",
+  "breeder_id": "kordes",
+  "year_raw": null,
+  "year": 1960,
+  "awards": [],
+  "colour_text": "Deep pink, silver(y) reverse, ages to lighter",
+  "colour_group": "pink",
+  "fragrance": "mild to strong, apple fragrance",
+  "description": "Deep pink, silver(y) reverse, ages to lighter . Mild to strong, apple fragrance. 100 to 142 petals. Average diameter 4\". Large, very full (41+ petals), cluster-flowered, in large clusters bloom form. Spring or summer flush with scattered later bloom.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.5462",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "crown-jewel",
+  "ksg_name": "CROWN JEWEL",
+  "canonical_name": "CROWN JEWEL",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.24226",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "debbie-thomas",
+  "ksg_name": "DEBBIE THOMAS",
+  "canonical_name": "DEBBIE THOMAS",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": "D. Thomas",
+  "breeder_id": "d-thomas",
+  "year_raw": null,
+  "year": 1996,
+  "awards": [],
+  "colour_text": "Crimson, lighter reverse",
+  "colour_group": "red",
+  "fragrance": "mild fragrance",
+  "description": "Crimson, lighter reverse. Mild fragrance. 41 petals. Large, full (26-40 petals), high-centered bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.1476",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "dolcezza",
+  "ksg_name": "DOLCEZZA",
+  "canonical_name": "DOLCEZZA",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.84268",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "domaine-de-chantilly",
+  "ksg_name": "DOMAINE DE CHANTILLY",
+  "canonical_name": "DOMAINE DE CHANTILLY",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": "Delbard",
+  "breeder_id": "delbard",
+  "year_raw": null,
+  "year": 2007,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": "strong, citrus, old rose fragrance",
+  "description": "Orange - yellow, blush outer petals, apricot shading. Strong, citrus, old rose fragrance. up to 80 petals. Average diameter 3.5\". Large, very full (41+ petals) bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.79279",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "donna-marella-agnelli",
+  "ksg_name": "DONNA MARELLA AGNELLI",
+  "canonical_name": "DONNA MARELLA AGNELLI",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": "Barni",
+  "breeder_id": "barni",
+  "year_raw": null,
+  "year": 1988,
+  "awards": [],
+  "colour_text": "Light pink",
+  "colour_group": "pink",
+  "fragrance": "moderate fragrance",
+  "description": "Light pink. Moderate fragrance. Double (17-25 petals) bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.28368",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "durance-ancian-rosa",
+  "ksg_name": "DURANCE ANCIAN ROSA",
+  "canonical_name": "DURANCE ANCIAN ROSA",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Massad",
+  "breeder_id": "massad",
+  "year_raw": null,
+  "year": 2008,
+  "awards": [],
+  "colour_text": "Pink, mauve shading, darker center",
+  "colour_group": "pink",
+  "fragrance": "strong, wild rose fragrance",
+  "description": "Pink, mauve shading, darker center. Strong, wild rose fragrance. Very full (41+ petals), rosette, scalloped bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.61640",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "elizabeth-stuart",
+  "ksg_name": "ELIZABETH STUART",
+  "canonical_name": "ELIZABETH STUART",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Massad",
+  "breeder_id": "massad",
+  "year_raw": null,
+  "year": 2003,
+  "awards": [],
+  "colour_text": "Apricot, pink undertones",
+  "colour_group": "pink",
+  "fragrance": "moderate fragrance",
+  "description": "Apricot, pink undertones. Moderate fragrance. Very full (41+ petals), cupped-to-flat, old-fashioned, quartered bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.36739",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "elysium-fields",
+  "ksg_name": "ELYSIUM FIELDS",
+  "canonical_name": "ELYSIUM FIELDS",
+  "is_new": true,
+  "class": "Floribunda",
+  "breeder_raw": "Kordes",
+  "breeder_id": "kordes",
+  "year_raw": null,
+  "year": 2001,
+  "awards": [],
+  "colour_text": "Orange-pink, yellow undertones",
+  "colour_group": "pink",
+  "fragrance": "mild fragrance",
+  "description": "Orange-pink, yellow undertones. [Orange-pink.]. Mild fragrance. Very full (41+ petals), cupped-to-flat, flat, rosette bloom form.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.69537",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "good-hope",
+  "ksg_name": "GOOD HOPE",
+  "canonical_name": "GOOD HOPE",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "green-light",
+  "ksg_name": "GREEN LIGHT",
+  "canonical_name": "GREEN LIGHT",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "grown-blue",
+  "ksg_name": "GROWN BLUE",
+  "canonical_name": "GROWN BLUE",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "hooley-dooley",
+  "ksg_name": "HOOLEY DOOLEY",
+  "canonical_name": "HOOLEY DOOLEY",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": 2019,
+  "awards": [],
+  "colour_text": "Pink",
+  "colour_group": "pink",
+  "fragrance": null,
+  "description": "Pink. Large, full (26-40 petals), cupped bloom form. Blooms in flushes throughout the season. Ovoid buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.96726",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "huddersfield-choral-society",
+  "ksg_name": "HUDDERSFIELD CHORAL SOCIETY",
+  "canonical_name": "HUDDERSFIELD CHORAL SOCIETY",
+  "is_new": true,
+  "class": "Floribunda",
+  "breeder_raw": "Rawlins",
+  "breeder_id": "rawlins",
+  "year_raw": null,
+  "year": 2011,
+  "awards": [],
+  "colour_text": "Purple, white reverse",
+  "colour_group": "mauve",
+  "fragrance": "strong fragrance",
+  "description": "Purple, white reverse. Strong fragrance. Average diameter 4.5\". Very large, full (26-40 petals), cluster-flowered, in small clusters bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.65040",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "jay-hiers",
+  "ksg_name": "JAY HIERS",
+  "canonical_name": "JAY HIERS",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": "M.S. Viraraghavan",
+  "breeder_id": "viraraghavan",
+  "year_raw": null,
+  "year": 2007,
+  "awards": [],
+  "colour_text": "Dark apricot to salmon-orange",
+  "colour_group": "orange",
+  "fragrance": "mild, spice fragrance",
+  "description": "Dark apricot to salmon-orange. Mild, spice fragrance. 20 to 30 petals. Average diameter 5\". Medium to large, full (26-40 petals), borne mostly solitary, fluted petals, high-centered to flat, open bloom form. Blooms in flushes throughout the season. Large buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.85987",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "jeri-jennings",
+  "ksg_name": "JERI JENNINGS",
+  "canonical_name": "JERI JENNINGS",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Barden",
+  "breeder_id": "barden",
+  "year_raw": null,
+  "year": 2007,
+  "awards": [],
+  "colour_text": "Golden-yellow",
+  "colour_group": "yellow",
+  "fragrance": "strong, musk, sweet fragrance",
+  "description": "Golden-yellow. Golden Yellow, Blooms pale as they mature, for a mix of shades in a spray.. Strong, musk, sweet fragrance. Average diameter 1.75\". Small to medium, very full (41+ petals), cluster-flowered, globular, old-fashioned, reflexed bloom form. Prolific, blooms in flushes throughout the season. Small buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.40934",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "jeris-purple-jewel",
+  "ksg_name": "JERI'S PURPLE JEWEL",
+  "canonical_name": "JERI'S PURPLE JEWEL",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "M.S. Viraraghavan",
+  "breeder_id": "viraraghavan",
+  "year_raw": null,
+  "year": 2016,
+  "awards": [],
+  "colour_text": "Purple",
+  "colour_group": "mauve",
+  "fragrance": "strong fragrance",
+  "description": "Purple. Strong fragrance. up to 40 petals. Average diameter 3\". Medium, full (26-40 petals), borne mostly solitary, in small clusters bloom form.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.85292",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "joy-of-life",
+  "ksg_name": "JOY OF LIFE",
+  "canonical_name": "JOY OF LIFE",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": "Tantau",
+  "breeder_id": "tantau",
+  "year_raw": null,
+  "year": 1993,
+  "awards": [],
+  "colour_text": "Red and white, red edges",
+  "colour_group": "white",
+  "fragrance": "moderate fragrance",
+  "description": "Red and white, red edges. Moderate fragrance. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.27978",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "julietta-princessa",
+  "ksg_name": "JULIETTA PRINCESSA",
+  "canonical_name": "JULIETTA PRINCESSA",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "kronprincesesse-mary",
+  "ksg_name": "KRONPRINCESESSE MARY",
+  "canonical_name": "KRONPRINCESESSE MARY",
+  "is_new": true,
+  "class": "Floribunda",
+  "breeder_raw": "Poulsen",
+  "breeder_id": "poulsen",
+  "year_raw": null,
+  "year": 1996,
+  "awards": [],
+  "colour_text": "White or white blend",
+  "colour_group": "white",
+  "fragrance": "mild fragrance",
+  "description": "White or white blend. Pale yellow to cream. Mild fragrance. up to 130 petals. Average diameter 2\". Medium, very full (41+ petals), old-fashioned, quartered bloom form. Blooms in flushes throughout the season. Small buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.42126",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "lampion",
+  "ksg_name": "LAMPION",
+  "canonical_name": "LAMPION",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.67225",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "lavender-dream",
+  "ksg_name": "LAVENDER DREAM",
+  "canonical_name": "LAVENDER DREAM",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Interplant",
+  "breeder_id": "interplant",
+  "year_raw": null,
+  "year": 1983,
+  "awards": [],
+  "colour_text": "Pink, lilac shading",
+  "colour_group": "pink",
+  "fragrance": null,
+  "description": "Pink, lilac shading. None / no, lavender fragrance. 11 to 15 petals. Average diameter 1.5\". Small, single to semi-double, cluster-flowered, in large clusters, flat bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.3753",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "lovely-green",
+  "ksg_name": "LOVELY GREEN",
+  "canonical_name": "LOVELY GREEN",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": "Meilland",
+  "breeder_id": "meilland",
+  "year_raw": null,
+  "year": 2005,
+  "awards": [],
+  "colour_text": "White, green undertones",
+  "colour_group": "white",
+  "fragrance": null,
+  "description": "White, green undertones. None / no fragrance. 60 to 70 petals. Average diameter 2.25\". Very full (41+ petals), in small clusters, globular bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.38918",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "manuel-canovas",
+  "ksg_name": "MANUEL CANOVAS",
+  "canonical_name": "MANUEL CANOVAS",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Massad",
+  "breeder_id": "massad",
+  "year_raw": null,
+  "year": 1995,
+  "awards": [],
+  "colour_text": "White or white blend",
+  "colour_group": "white",
+  "fragrance": "mild fragrance",
+  "description": "White or white blend. Mild fragrance. Full (26-40 petals), globular, spiral centers bloom form.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.24925",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "mary-wall-rusaia",
+  "ksg_name": "MARY WALL RUSAIA",
+  "canonical_name": "MARY WALL RUSAIA",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "myras-green",
+  "ksg_name": "MYRA'S GREEN",
+  "canonical_name": "MYRA'S GREEN",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "ottavio-missoni",
+  "ksg_name": "OTTAVIO MISSONI",
+  "canonical_name": "OTTAVIO MISSONI",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": "Barni",
+  "breeder_id": "barni",
+  "year_raw": null,
+  "year": 2014,
+  "awards": [],
+  "colour_text": "Dark red, pink stripes",
+  "colour_group": "bicolour",
+  "fragrance": "moderate fragrance",
+  "description": "Dark red, pink stripes. Moderate fragrance. Full (26-40 petals), globular bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.71051",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "peter-paul-rubens",
+  "ksg_name": "PETER-PAUL RUBENS",
+  "canonical_name": "PETER-PAUL RUBENS",
+  "is_new": true,
+  "class": "Floribunda",
+  "breeder_raw": "Vissers",
+  "breeder_id": "vissers",
+  "year_raw": null,
+  "year": 2002,
+  "awards": [],
+  "colour_text": "Pink, apricot center, ages to lighter",
+  "colour_group": "pink",
+  "fragrance": "strong, myrrh fragrance",
+  "description": "Pink, apricot center, ages to lighter . Strong, myrrh fragrance. Very full (41+ petals), globular, nodding or \"weak neck\" bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.65767",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "princesse-charlene-de-monaco",
+  "ksg_name": "PRINCESSE CHARLENE DE MONACO",
+  "canonical_name": "PRINCESSE CHARLENE DE MONACO",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": "Meilland",
+  "breeder_id": "meilland",
+  "year_raw": null,
+  "year": 2010,
+  "awards": [],
+  "colour_text": "Light pink, peach shading",
+  "colour_group": "pink",
+  "fragrance": "strong fragrance",
+  "description": "Light pink, peach shading. [Light apricot and pink.] Strong fragrance. 66 to 71 petals. Average diameter 5\". Very large, double (17-25 petals), very full (41+ petals), borne mostly solitary, in small clusters, button-eye, cupped, old-fashioned bloom form. Blooms in flushes throughout the season. Large, ovoid buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.65539",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "red-apple",
+  "ksg_name": "RED APPLE",
+  "canonical_name": "RED APPLE",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "seven-star",
+  "ksg_name": "SEVEN STAR",
+  "canonical_name": "SEVEN STAR",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "street-parade",
+  "ksg_name": "STREET PARADE",
+  "canonical_name": "STREET PARADE",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "sunny-brook",
+  "ksg_name": "SUNNY BROOK",
+  "canonical_name": "SUNNY BROOK",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "sweet-antike-freelander",
+  "ksg_name": "SWEET ANTIKE FREELANDER",
+  "canonical_name": "SWEET ANTIKE FREELANDER",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": "Kordes",
+  "breeder_id": "kordes",
+  "year_raw": null,
+  "year": 1998,
+  "awards": [],
+  "colour_text": "Blush",
+  "colour_group": null,
+  "fragrance": "strong fragrance",
+  "description": "Blush. Strong fragrance. 70 to 80 petals. Average diameter 3.25\". Medium to large, very full (41+ petals), borne mostly solitary, in small clusters, old-fashioned, quartered, reflexed bloom form. Blooms in flushes throughout the season. Pointed, ovoid buds.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.61730",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "tan-blue",
+  "ksg_name": "TAN BLUE",
+  "canonical_name": "TAN BLUE",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "the-master",
+  "ksg_name": "THE MASTER",
+  "canonical_name": "THE MASTER",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "truly-sincerely",
+  "ksg_name": "TRULY SINCERELY",
+  "canonical_name": "TRULY SINCERELY",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "white-peach-strawberry",
+  "ksg_name": "WHITE PEACH STRAWBERRY",
+  "canonical_name": "WHITE PEACH STRAWBERRY",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "white-piano",
+  "ksg_name": "WHITE PIANO",
+  "canonical_name": "WHITE PIANO",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "wildcat",
+  "ksg_name": "WILDCAT",
+  "canonical_name": "WILDCAT",
+  "is_new": true,
+  "class": "Floribunda",
+  "breeder_raw": "Dickson",
+  "breeder_id": "dickson",
+  "year_raw": null,
+  "year": 2009,
+  "awards": [],
+  "colour_text": "Orange, red edges",
+  "colour_group": "orange",
+  "fragrance": null,
+  "description": "Orange, red edges. Fading to a dark yellow. Semi-double to double, ruffled bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.64653",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "carding-mill",
+  "ksg_name": "CARDING MILL",
+  "canonical_name": "CARDING MILL",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2004,
+  "awards": [],
+  "colour_text": "Apricot or apricot blend",
+  "colour_group": "orange",
+  "fragrance": "moderate, myrrh fragrance",
+  "description": "Apricot or apricot blend. Moderate, myrrh fragrance. 80 petals. Average diameter 3\". Large, very full (41+ petals), in small clusters, globular, ruffled bloom form. Blooms in flushes throughout the season.",
+  "price_inr": 500,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.37531",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "queen-of-sweden",
+  "ksg_name": "QUEEN OF SWEDEN",
+  "canonical_name": "QUEEN OF SWEDEN",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 2004,
+  "awards": [],
+  "colour_text": "Light pink, apricot highlights",
+  "colour_group": "pink",
+  "fragrance": "mild, myrrh fragrance",
+  "description": "Light pink, apricot highlights. Mild, myrrh fragrance. up to 140 petals. Average diameter 2.75\". Large, very full (41+ petals), in small clusters, cupped bloom form. Blooms in flushes throughout the season. Pointed, ovoid buds.",
+  "price_inr": 500,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.38219",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "strawberry-hill",
+  "ksg_name": "STRAWBERRY HILL",
+  "canonical_name": "STRAWBERRY HILL",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 1998,
+  "awards": [],
+  "colour_text": "Light pink",
+  "colour_group": "pink",
+  "fragrance": "strong, myrrh fragrance",
+  "description": "Light pink. Strong, myrrh fragrance. 55 to 120 petals. Average diameter 3.5\". Large, very full (41+ petals), cluster-flowered, in small clusters, cupped, old-fashioned bloom form. Blooms in flushes throughout the season. Medium, pointed, ovoid buds.",
+  "price_inr": 500,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.41636",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "geoff-hamilton",
+  "ksg_name": "GEOFF HAMILTON",
+  "canonical_name": "GEOFF HAMILTON",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 1997,
+  "awards": [],
+  "colour_text": "Pink",
+  "colour_group": "pink",
+  "fragrance": "strong fragrance",
+  "description": "Pink. Strong fragrance. 41 to 108 petals. Average diameter 2.5\". Medium to large, full (26-40 petals), cluster-flowered, in small clusters, globular, old-fashioned, rounded bloom form. Blooms in flushes throughout the season.",
+  "price_inr": 500,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.18265",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "john-clare",
+  "ksg_name": "JOHN CLARE",
+  "canonical_name": "JOHN CLARE",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 1994,
+  "awards": [],
+  "colour_text": "Crimson",
+  "colour_group": "red",
+  "fragrance": "mild fragrance",
+  "description": "Crimson. Mild fragrance. Average diameter 4.25\". Large, double (17-25 petals), in small clusters, cupped bloom form. Occasional repeat later in the season. Ovoid buds.",
+  "price_inr": 500,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.1933",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "spirit-of-freedom",
+  "ksg_name": "SPIRIT OF FREEDOM",
+  "canonical_name": "SPIRIT OF FREEDOM",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 1998,
+  "awards": [],
+  "colour_text": "Light pink",
+  "colour_group": "pink",
+  "fragrance": "moderate, myrrh fragrance",
+  "description": "Light pink. Moderate, myrrh fragrance. up to 200 petals. Average diameter 2.75\". Large, in large clusters, cupped bloom form. Blooms in flushes throughout the season. Rounded buds.",
+  "price_inr": 500,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.38211",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "leander",
+  "ksg_name": "LEANDER",
+  "canonical_name": "LEANDER",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 1982,
+  "awards": [],
+  "colour_text": "Apricot or apricot blend",
+  "colour_group": "orange",
+  "fragrance": "fruity fragrance",
+  "description": "Apricot or apricot blend. Fruity fragrance. Very double bloom form. Blooms in flushes throughout the season.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.2029",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "abraham-darby",
+  "ksg_name": "ABRAHAM DARBY",
+  "canonical_name": "ABRAHAM DARBY",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "breeder_id": "austin",
+  "year_raw": null,
+  "year": 1985,
+  "awards": [],
+  "colour_text": "Apricot and light pink, lighter edges",
+  "colour_group": "pink",
+  "fragrance": "strong, fruity fragrance",
+  "description": "Apricot and light pink, lighter edges. Strong, fruity fragrance. 70 petals. Average diameter 5\". Large, very full (41+ petals), cluster-flowered, in small clusters, cupped, old-fashioned, quartered bloom form. Prolific, continuous (perpetual) bloom throughout the season. Large buds.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.21",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "laurent-cabrol",
+  "ksg_name": "LAURENT CABROL",
+  "canonical_name": "LAURENT CABROL",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": "Massad",
+  "breeder_id": "massad",
+  "year_raw": null,
+  "year": 2010,
+  "awards": [],
+  "colour_text": "Pink",
+  "colour_group": "pink",
+  "fragrance": "moderate, raspberry fragrance",
+  "description": "Pink. Moderate, raspberry fragrance. Double (17-25 petals), quartered bloom form. Blooms in flushes throughout the season.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.63443",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "mon-coeur",
+  "ksg_name": "MON COEUR",
+  "canonical_name": "MON COEUR",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.73483",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "explorer",
+  "ksg_name": "EXPLORER",
+  "canonical_name": "EXPLORER",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "lori",
+  "ksg_name": "LORI",
+  "canonical_name": "LORI",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.47383",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "les-fraises",
+  "ksg_name": "LES FRAISES",
+  "canonical_name": "LES FRAISES",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.94041",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "wine-cellar",
+  "ksg_name": "WINE CELLAR",
+  "canonical_name": "WINE CELLAR",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "clg-westerland",
+  "ksg_name": "CLG.WESTERLAND",
+  "canonical_name": "CLG.WESTERLAND",
+  "is_new": true,
+  "class": "Climber",
+  "breeder_raw": "Kordes",
+  "breeder_id": "kordes",
+  "year_raw": null,
+  "year": 1968,
+  "awards": [],
+  "colour_text": "Apricot - orange",
+  "colour_group": "orange",
+  "fragrance": "strong, clove, rose, spice fragrance",
+  "description": "Apricot - orange. Strong, clove, rose, spice fragrance. 20 to 30 petals. Average diameter 4.25\". Large, double (17-25 petals), cluster-flowered, in small clusters, cupped, ruffled bloom form. Blooms in flushes throughout the season. Ovoid buds.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.6065",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "moksha",
+  "ksg_name": "MOKSHA",
+  "canonical_name": "MOKSHA",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": 1988,
+  "awards": [],
+  "colour_text": "Orange-pink",
+  "colour_group": "pink",
+  "fragrance": "strong fragrance",
+  "description": "Orange-pink. Strong fragrance. Large, double (17-25 petals) bloom form.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.47531",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "nano-gold-moulin",
+  "ksg_name": "NANO GOLD MOULIN",
+  "canonical_name": "NANO GOLD MOULIN",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "tchaikovski",
+  "ksg_name": "TCHAIKOVSKI",
+  "canonical_name": "TCHAIKOVSKI",
+  "is_new": true,
+  "class": "Hybrid Tea",
+  "breeder_raw": "Meilland",
+  "breeder_id": "meilland",
+  "year_raw": null,
+  "year": 2000,
+  "awards": [],
+  "colour_text": "White, yellow center",
+  "colour_group": "white",
+  "fragrance": "mild to strong fragrance",
+  "description": "White, yellow center.. Mild to strong fragrance. 41 petals. Average diameter 4\". Medium, very full (41+ petals), in small clusters, old-fashioned, rosette bloom form. Continuous (perpetual) bloom throughout the season.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.37084",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "summer-fireworks",
+  "ksg_name": "SUMMER FIREWORKS",
+  "canonical_name": "SUMMER FIREWORKS",
+  "is_new": true,
+  "class": "Shrub",
+  "breeder_raw": "Jiang Zhengzhi",
+  "breeder_id": "jiang-zhengzhi",
+  "year_raw": null,
+  "year": 2012,
+  "awards": [],
+  "colour_text": "Salmon-pink fading in higher temperatures",
+  "colour_group": "pink",
+  "fragrance": "mild, tea fragrance",
+  "description": "Salmon-pink fading in higher temperatures. Mild, tea fragrance. 75 petals. Average diameter 3.25\". Medium, very full (41+ petals), borne mostly solitary, in small clusters, cupped, quartered bloom form. Prolific, continuous (perpetual) bloom throughout the season. Medium, rounded buds.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.93484",
+   "match_confidence": "manual"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "madame-aldiron",
+  "ksg_name": "MADAME ALDIRON",
+  "canonical_name": "MADAME ALDIRON",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "robin",
+  "ksg_name": "ROBIN",
+  "canonical_name": "ROBIN",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "dracula-kiss",
+  "ksg_name": "DRACULA KISS",
+  "canonical_name": "DRACULA KISS",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "alice-faye",
+  "ksg_name": "ALICE FAYE",
+  "canonical_name": "ALICE FAYE",
+  "is_new": true,
+  "class": "Miniature",
+  "breeder_raw": "McCann",
+  "breeder_id": "mccann",
+  "year_raw": null,
+  "year": 1992,
+  "awards": [],
+  "colour_text": "Red, yellow undertones",
+  "colour_group": "red",
+  "fragrance": null,
+  "description": "Red, yellow undertones. None / no fragrance. 22 to 24 petals. Average diameter 2.5\". Medium, double (17-25 petals) bloom form. Blooms in flushes throughout the season.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.135",
+   "match_confidence": "exact"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "clg-anametta",
+  "ksg_name": "CLG. ANAMETTA",
+  "canonical_name": "CLG. ANAMETTA",
+  "is_new": true,
+  "class": "Climber",
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "kiss-me",
+  "ksg_name": "KISS ME",
+  "canonical_name": "KISS ME",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.39827",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "afternoon-delight",
+  "ksg_name": "AFTERNOON DELIGHT",
+  "canonical_name": "AFTERNOON DELIGHT",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "voyage",
+  "ksg_name": "VOYAGE",
+  "canonical_name": "VOYAGE",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.69552",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "plume",
+  "ksg_name": "PLUME",
+  "canonical_name": "PLUME",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.77778",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "de-capo",
+  "ksg_name": "DE CAPO",
+  "canonical_name": "DE CAPO",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.18749",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "congratulations",
+  "ksg_name": "CONGRATULATIONS",
+  "canonical_name": "CONGRATULATIONS",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.16733",
+   "match_confidence": "fuzzy"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "warm-citron",
+  "ksg_name": "WARM CITRON",
+  "canonical_name": "WARM CITRON",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "mansfield-park",
+  "ksg_name": "MANSFIELD PARK",
+  "canonical_name": "MANSFIELD PARK",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  },
+  "links": {
+   "wikidata": null,
+   "breeder_url": null,
+   "ars": null
+  }
+ },
+ {
+  "id": "esparance",
+  "ksg_name": "ESPARANCE",
+  "canonical_name": "ESPARANCE",
+  "is_new": true,
+  "class": null,
+  "breeder_raw": null,
+  "breeder_id": null,
+  "year_raw": null,
+  "year": null,
+  "awards": [],
+  "colour_text": "",
+  "colour_group": null,
+  "fragrance": null,
+  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "price_inr": 450,
+  "ksg_page": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.34591",
+   "match_confidence": "fuzzy"
   },
   "links": {
    "wikidata": null,

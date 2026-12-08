@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.65040",
+  "fetchedAt": "2026-12-08T19:06:47.261Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 784,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.461879",
+      "credit": "Robert Neil Rippetoe",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.33"
+    },
+    {
+      "file": "2.webp",
+      "width": 351,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.453959",
+      "credit": "Pranab Jyoti Phukan",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4908239"
+    },
+    {
+      "file": "3.webp",
+      "width": 596,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.456188",
+      "credit": "Robert Neil Rippetoe",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.33"
+    },
+    {
+      "file": "4.webp",
+      "width": 623,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.453622",
+      "credit": "Michael Garhart",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.105070"
+    }
+  ]
+}

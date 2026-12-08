@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.1933",
+  "fetchedAt": "2026-12-08T19:13:26.847Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 621,
+      "height": 294,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.458440",
+      "credit": "jedmar",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.101610"
+    },
+    {
+      "file": "2.webp",
+      "width": 800,
+      "height": 534,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.421528",
+      "credit": "Kathleen Aspenns",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4906242"
+    },
+    {
+      "file": "3.webp",
+      "width": 548,
+      "height": 498,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.458395",
+      "credit": "jedmar",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.101610"
+    },
+    {
+      "file": "4.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.415979",
+      "credit": "Huyustus",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4901866"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "hmfId": "2.61730",
+  "fetchedAt": "2026-12-08T19:11:06.249Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 535,
+      "height": 771,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.305595",
+      "credit": "jedmar",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.101610"
+    },
+    {
+      "file": "2.webp",
+      "width": 450,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.149764",
+      "credit": "markiz41",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.116395"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.41636",
+  "fetchedAt": "2026-12-08T19:12:40.256Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 609,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.460349",
+      "credit": "Elestrial's Garden",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4906788"
+    },
+    {
+      "file": "2.webp",
+      "width": 647,
+      "height": 274,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.457787",
+      "credit": "jedmar",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.101610"
+    },
+    {
+      "file": "3.webp",
+      "width": 527,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.459353",
+      "credit": "Earth Angel Flower Farm",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4906769"
+    },
+    {
+      "file": "4.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.452189",
+      "credit": "cgurtler",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4907385"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.69537",
+  "fetchedAt": "2026-12-08T19:06:13.494Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 778,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.454143",
+      "credit": "Johno",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4891373"
+    },
+    {
+      "file": "2.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.422490",
+      "credit": "Alana Strang",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.250814"
+    },
+    {
+      "file": "3.webp",
+      "width": 800,
+      "height": 634,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.451760",
+      "credit": "Johno",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4891373"
+    },
+    {
+      "file": "4.webp",
+      "width": 800,
+      "height": 506,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.362054",
+      "credit": "Johno",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4891373"
+    }
+  ]
+}

@@ -25,7 +25,7 @@ describe("filters", () => {
     expect(hits.map((r) => r.id).sort()).toEqual(["alliance"]);
   });
   it("ORs values within one facet", () => {
-    expect(run({ classes: ["Climber", "Polyantha"] }).every((r) => ["Climber", "Polyantha"].includes(r.class))).toBe(true);
+    expect(run({ classes: ["Climber", "Polyantha"] }).every((r) => ["Climber", "Polyantha"].includes(r.class!))).toBe(true);
   });
   it("has an empty combination", () => {
     expect(run({ classes: ["Climber"], colours: ["yellow"] })).toEqual([]);

@@ -16,7 +16,7 @@ export const RoseSchema = z.object({
   ksg_name: z.string(),
   canonical_name: z.string(),
   is_new: z.boolean(),
-  class: z.enum(ROSE_CLASSES),
+  class: z.enum(ROSE_CLASSES).nullable(),
   breeder_raw: z.string().nullable(),
   breeder_id: z.string().nullable(),
   year_raw: z.string().nullable(),

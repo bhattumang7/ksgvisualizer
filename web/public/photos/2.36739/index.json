@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.36739",
+  "fetchedAt": "2026-12-08T19:05:48.853Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 678,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.449162",
+      "credit": "Ingvill Berg",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4899521"
+    },
+    {
+      "file": "2.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.378852",
+      "credit": "Maritta",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4896867"
+    },
+    {
+      "file": "3.webp",
+      "width": 800,
+      "height": 606,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.414466",
+      "credit": "The Rose Geek",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4903341"
+    },
+    {
+      "file": "4.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.378851",
+      "credit": "Maritta",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4896867"
+    }
+  ]
+}

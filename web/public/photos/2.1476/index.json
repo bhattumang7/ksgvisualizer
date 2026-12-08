@@ -1,0 +1,22 @@
+{
+  "hmfId": "2.1476",
+  "fetchedAt": "2026-12-08T19:04:16.221Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 400,
+      "height": 390,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.179220",
+      "credit": "Cliff",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.280"
+    },
+    {
+      "file": "2.webp",
+      "width": 360,
+      "height": 360,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.43375",
+      "credit": "jeff raines",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.100181"
+    }
+  ]
+}

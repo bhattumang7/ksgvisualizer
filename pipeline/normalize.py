@@ -110,6 +110,31 @@ def award_obj(a: str) -> dict:
     return {"name": re.sub(r"\s*(?:'|’)?\d{2,4}\s*$", "", a).strip() or a, "year": year}
 
 
+def breeder_record(b: str, sample_by_name: dict) -> dict:
+    s = sample_by_name.get(b)
+    if s:
+        return dict(s)
+    country = BREEDER_COUNTRY.get(b)
+    return {"id": slug(b), "ksg_name": b, "name": b, "country": country,
+            "indian": True if country == "IN" else (False if country else None)}
+
+
+def additions() -> list[dict]:
+    """Roses KSG sells that are not in the PDF (data/additions.json, hand-curated), as full rose records."""
+    path = DATA / "additions.json"
+    out = []
+    for a in json.loads(path.read_text()) if path.exists() else []:
+        out.append({
+            "id": a["id"], "ksg_name": a["ksg_name"], "canonical_name": a["ksg_name"],
+            "is_new": True, "class": a["class"], "breeder_raw": a["breeder_raw"], "breeder_id": None,
+            "year_raw": None, "year": a["year"], "awards": [],
+            "colour_text": a["colour_text"], "colour_group": colour_group(a["colour_text"]),
+            "fragrance": a["fragrance"], "description": a["description"], "price_inr": a["price_inr"], "ksg_page": None,
+            "hmf": dict(a["hmf"]), "links": {"wikidata": None, "breeder_url": None, "ars": None},
+        })
+    return out
+
+
 def build():
     entries = json.loads((DATA / "raw" / "entries.json").read_text())
     first = [parse_entry(e["raw_text"], e["price_raw"]) for e in entries]
@@ -133,10 +158,7 @@ def build():
         if b:
             bid = slug(b)
             if bid not in breeders:
-                s = sample_by_name.get(b)
-                breeders[bid] = ({**s, "id": s["id"]} if s else
-                                 {"id": bid, "ksg_name": b, "name": b,
-                                  "country": BREEDER_COUNTRY.get(b), "indian": True if BREEDER_COUNTRY.get(b) == "IN" else (False if b in BREEDER_COUNTRY else None)})
+                breeders[bid] = breeder_record(b, sample_by_name)
             bid = breeders[bid]["id"]
         ctext = colour_text(p["description"])
         group = colour_group(ctext)
@@ -153,6 +175,16 @@ def build():
             "hmf": {"id": None, "url": None, "match_confidence": "none"},
             "links": {"wikidata": None, "breeder_url": None, "ars": None},
         })
+
+    for r in additions():
+        if r["id"] in {x["id"] for x in roses}:
+            raise ValueError(f"data/additions.json repeats rose id {r['id']}")
+        b = r["breeder_raw"]
+        if b:
+            bid = slug(b)
+            breeders.setdefault(bid, breeder_record(b, sample_by_name))
+            r["breeder_id"] = breeders[bid]["id"]
+        roses.append(r)
 
     hm_path = DATA / "hmf-matches.json"
     hmf_matches = json.loads(hm_path.read_text()) if hm_path.exists() else {}
