@@ -1267,6 +1267,13 @@
   "indian": null
  },
  {
+  "id": "sanjoy-mukherjee",
+  "ksg_name": "Sanjoy Mukherjee",
+  "name": "Sanjoy Mukherjee",
+  "country": "IN",
+  "indian": true
+ },
+ {
   "id": "santiago-brown",
   "ksg_name": "Santiago Brown",
   "name": "Santiago Brown",

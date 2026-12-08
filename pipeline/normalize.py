@@ -37,6 +37,7 @@ BREEDER_COUNTRY = {
     "IARI": "IN", "G.Kasturi Rangan": "IN", "M.S.Viraraghavan": "IN", "M.S. Viraraghavan": "IN",
     "Dr.N.V.Shastri": "IN", "Kasturi & Sriram": "IN", "Kasturi & Sriram(KSG Son)": "IN",
     "G.Kasturi Rangan(KSG Son)": "IN",
+    "Sanjoy Mukherjee": "IN",
 }
 
 

@@ -386,17 +386,17 @@
  {
   "id": "crown-jewel",
   "ksg_name": "CROWN JEWEL",
-  "class": null,
-  "breeder_raw": null,
-  "year": null,
-  "colour_text": "",
-  "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "class": "Hybrid Tea",
+  "breeder_raw": "Sanjoy Mukherjee",
+  "year": 2023,
+  "colour_text": "Orange",
+  "fragrance": "moderate fragrance",
+  "description": "Large orange blooms with a star-shaped, high-centred form and moderate fragrance. Details from IRF Roses (indianrosehub.com).",
   "price_inr": null,
   "hmf": {
    "id": null,
-   "url": "https://www.helpmefind.com/gardening/l.php?l=2.24226",
-   "match_confidence": "fuzzy"
+   "url": null,
+   "match_confidence": "none"
   }
  },
  {
