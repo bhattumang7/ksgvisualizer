@@ -291,11 +291,11 @@
   "id": "bounty-way",
   "ksg_name": "BOUNTY WAY",
   "class": null,
-  "breeder_raw": null,
+  "breeder_raw": "G-Rose",
   "year": null,
-  "colour_text": "",
+  "colour_text": "Lilac",
   "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "description": "Lilac rose from G-Rose of Korea. Taken from a FloralDaily trade article, not confirmed as the plant KSG sells.",
   "price_inr": null,
   "hmf": {
    "id": null,
@@ -661,9 +661,9 @@
   "class": null,
   "breeder_raw": null,
   "year": null,
-  "colour_text": "",
+  "colour_text": "Pink",
   "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "description": "Pink spray rose, grown as a cut flower. Taken from a Thursd trade listing, not confirmed as the plant KSG sells.",
   "price_inr": null,
   "hmf": {
    "id": null,
@@ -866,12 +866,12 @@
  {
   "id": "street-parade",
   "ksg_name": "STREET PARADE",
-  "class": null,
+  "class": "Hybrid Tea",
   "breeder_raw": null,
   "year": null,
   "colour_text": "",
-  "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "fragrance": "strong, citrusy fragrance",
+  "description": "Hybrid tea with 4-5 inch blooms in clusters and a strong, citrusy fragrance. Taken from a South African nursery's listing, not confirmed as the plant KSG sells.",
   "price_inr": null,
   "hmf": {
    "id": null,
@@ -1171,16 +1171,16 @@
   "id": "explorer",
   "ksg_name": "EXPLORER",
   "class": null,
-  "breeder_raw": null,
+  "breeder_raw": "Interplant",
   "year": null,
-  "colour_text": "",
+  "colour_text": "Deep red",
   "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "description": "Deep red, velvety cut rose introduced in 2011. Taken from a FloralDaily trade article, not confirmed as the plant KSG sells.",
   "price_inr": 450,
   "hmf": {
    "id": null,
-   "url": null,
-   "match_confidence": "none"
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.72667",
+   "match_confidence": "fuzzy"
   }
  },
  {
@@ -1203,16 +1203,16 @@
   "id": "les-fraises",
   "ksg_name": "LES FRAISES",
   "class": null,
-  "breeder_raw": null,
-  "year": null,
-  "colour_text": "",
+  "breeder_raw": "Yagi Rose Garden",
+  "year": 2014,
+  "colour_text": "Milky white, pink centre",
   "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "description": "Japanese shrub rose with milky white blooms and pink centres. Taken from nursery listings, not confirmed as the plant KSG sells.",
   "price_inr": 450,
   "hmf": {
    "id": null,
-   "url": "https://www.helpmefind.com/gardening/l.php?l=2.94041",
-   "match_confidence": "fuzzy"
+   "url": null,
+   "match_confidence": "none"
   }
  },
  {
@@ -1507,11 +1507,11 @@
   "id": "mansfield-park",
   "ksg_name": "MANSFIELD PARK",
   "class": null,
-  "breeder_raw": null,
+  "breeder_raw": "Jan Spek",
   "year": null,
-  "colour_text": "",
+  "colour_text": "Pale pink",
   "fragrance": null,
-  "description": "New variety on KSG's 2026 list. Details are not confirmed yet.",
+  "description": "Pale pink spray rose (variety 'Specarp') with cupped, ruffled blooms. Taken from a Thursd trade listing, not confirmed as the plant KSG sells.",
   "price_inr": 450,
   "hmf": {
    "id": null,

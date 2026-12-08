@@ -497,6 +497,13 @@
   "indian": true
  },
  {
+  "id": "g-rose",
+  "ksg_name": "G-Rose",
+  "name": "G-Rose",
+  "country": null,
+  "indian": null
+ },
+ {
   "id": "gandy",
   "ksg_name": "Gandy",
   "name": "Gandy",
@@ -675,6 +682,13 @@
   "id": "james",
   "ksg_name": "James",
   "name": "James",
+  "country": null,
+  "indian": null
+ },
+ {
+  "id": "jan-spek",
+  "ksg_name": "Jan Spek",
+  "name": "Jan Spek",
   "country": null,
   "indian": null
  },
@@ -1662,6 +1676,13 @@
   "id": "wright",
   "ksg_name": "Wright",
   "name": "Wright",
+  "country": null,
+  "indian": null
+ },
+ {
+  "id": "yagi-rose-garden",
+  "ksg_name": "Yagi Rose Garden",
+  "name": "Yagi Rose Garden",
   "country": null,
   "indian": null
  },
