@@ -1534,5 +1534,117 @@
    "url": "https://www.helpmefind.com/gardening/l.php?l=2.34591",
    "match_confidence": "fuzzy"
   }
+ },
+ {
+  "id": "gabriel-oak",
+  "ksg_name": "GABRIEL OAK",
+  "class": "Shrub",
+  "breeder_raw": "Austin",
+  "year": 2011,
+  "colour_text": "Deep pink",
+  "fragrance": "strong, fruity fragrance",
+  "description": "Deep pink. Strong, fruity fragrance. up to 125 petals. Average diameter 3.75\". Large, very full (41+ petals), rosette bloom form. Blooms in flushes throughout the season. Wide oval buds.",
+  "price_inr": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.83177",
+   "match_confidence": "manual"
+  }
+ },
+ {
+  "id": "scented-air",
+  "ksg_name": "SCENTED AIR",
+  "class": "Floribunda",
+  "breeder_raw": "Interplant",
+  "year": null,
+  "colour_text": "Mauve - pink",
+  "fragrance": "strong fragrance",
+  "description": "Mauve - pink. Strong fragrance. Large, full (26-40 petals), cupped bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.43682",
+   "match_confidence": "manual"
+  }
+ },
+ {
+  "id": "coffret",
+  "ksg_name": "COFFRET",
+  "class": "Shrub",
+  "breeder_raw": "Kawamoto",
+  "year": null,
+  "colour_text": "Lilac, light green outer petals",
+  "fragrance": "strong, tea fragrance",
+  "description": "Lilac, light green outer petals. Strong, tea fragrance. Medium, full (26-40 petals), in small clusters bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.86200",
+   "match_confidence": "manual"
+  }
+ },
+ {
+  "id": "tycoon",
+  "ksg_name": "TYCOON",
+  "class": null,
+  "breeder_raw": null,
+  "year": null,
+  "colour_text": "Orange",
+  "fragrance": null,
+  "description": "Orange. Double (17-25 petals) bloom form.",
+  "price_inr": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.72664",
+   "match_confidence": "manual"
+  }
+ },
+ {
+  "id": "dames-de-chenonceau",
+  "ksg_name": "DAMES DE CHENONCEAU",
+  "class": "Shrub",
+  "breeder_raw": "Delbard",
+  "year": 2002,
+  "colour_text": "Pink, apricot shading",
+  "fragrance": "mild to strong, anise, citrus, fruity fragrance",
+  "description": "Pink, apricot shading. Mild to strong, anise, citrus, fruity fragrance. Large, very double bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.37225",
+   "match_confidence": "manual"
+  }
+ },
+ {
+  "id": "scented-jewel",
+  "ksg_name": "SCENTED JEWEL",
+  "class": null,
+  "breeder_raw": "Interplant",
+  "year": 2014,
+  "colour_text": "Mauve, white streaks, stripes, flecks",
+  "fragrance": "strong, sweet fragrance",
+  "description": "Mauve, white streaks, stripes, flecks. Strong, sweet fragrance. Average diameter 2.25\". Medium, double (17-25 petals), in small clusters bloom form. Blooms in flushes throughout the season.",
+  "price_inr": null,
+  "hmf": {
+   "id": null,
+   "url": "https://www.helpmefind.com/gardening/l.php?l=2.95868",
+   "match_confidence": "manual"
+  }
+ },
+ {
+  "id": "queens-crown",
+  "ksg_name": "QUEEN'S CROWN",
+  "class": null,
+  "breeder_raw": null,
+  "year": null,
+  "colour_text": "Lavender",
+  "fragrance": null,
+  "description": "Lavender cut-flower rose with layered, garden-like petals, medium buds and a long vase life. Details from Rosaprima (rosaprima.com).",
+  "price_inr": null,
+  "hmf": {
+   "id": null,
+   "url": null,
+   "match_confidence": "none"
+  }
  }
 ]

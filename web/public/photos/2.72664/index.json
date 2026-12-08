@@ -1,0 +1,38 @@
+{
+  "hmfId": "2.72664",
+  "fetchedAt": "2026-12-08T22:40:56.301Z",
+  "photos": [
+    {
+      "file": "1.webp",
+      "width": 600,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.449815",
+      "credit": "Roses on the Side",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.4903513"
+    },
+    {
+      "file": "2.webp",
+      "width": 741,
+      "height": 800,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.427235",
+      "credit": "Matthew 0rwat",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.85679"
+    },
+    {
+      "file": "3.webp",
+      "width": 800,
+      "height": 632,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.442314",
+      "credit": "Beth's Northern CA Rose Garden",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.5792"
+    },
+    {
+      "file": "4.webp",
+      "width": 800,
+      "height": 600,
+      "pageUrl": "https://www.helpmefind.com/gardening/l.php?l=21.390684",
+      "credit": "Beth's Northern CA Rose Garden",
+      "creditUrl": "https://www.helpmefind.com/gardening/l.php?l=99.5792"
+    }
+  ]
+}
