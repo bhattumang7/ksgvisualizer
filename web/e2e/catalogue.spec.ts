@@ -65,3 +65,38 @@ test("unmatched rose shows the placeholder", async ({ page }) => {
   await page.goto("/rose/raven");
   await expect(page.getByText("couldn't match this rose")).toBeVisible();
 });
+
+test("All roses returns to the same filters, page, view and scroll position", async ({ page }) => {
+  await page.goto("/?sort=price-desc");
+  await page.getByRole("button", { name: "List" }).click();
+  await page.getByRole("button", { name: /Next/ }).click();
+  await expect(page.getByText("Page 2 of 4")).toBeVisible();
+  await expect(page).toHaveURL(/page=2/);
+  const url = page.url();
+
+  const card = page.getByRole("region", { name: "Results" }).getByRole("link").last();
+  await card.scrollIntoViewIfNeeded();
+  const y = await page.evaluate(() => window.scrollY);
+  expect(y).toBeGreaterThan(0);
+
+  // Through the rose page, then on to the breeder page when there is one.
+  for (const viaBreeder of [false, true]) {
+    await card.click();
+    await expect(page).toHaveURL(/\/rose\//);
+    if (viaBreeder) {
+      await page.locator('dl a[href*="/breeder/"]').click();
+      await expect(page).toHaveURL(/\/breeder\//);
+    }
+    await page.getByRole("link", { name: "← All roses" }).click();
+    await expect(page).toHaveURL(url);
+    await expect(page.getByText("Page 2 of 4")).toBeVisible();
+    await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(y);
+  }
+
+  // The browser's own Back button must keep working too.
+  await card.click();
+  await expect(page).toHaveURL(/\/rose\//);
+  await page.goBack();
+  await expect(page).toHaveURL(url);
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(y);
+});

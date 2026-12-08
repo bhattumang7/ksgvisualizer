@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { joinBreeders } from "@/lib/catalogue";
 import { loadDataset } from "@/lib/data";
 import { withCardPhotos } from "@/lib/photos";
+import { AllRosesLink } from "@/components/AllRosesLink";
 import { RoseCard } from "@/components/RoseCard";
 
 export function generateStaticParams() {
@@ -25,7 +25,7 @@ export default async function BreederPage({ params }: Readonly<PageProps<"/breed
 
   return (
     <main className="mx-auto max-w-6xl px-4 py-6">
-      <Link href="/" className="text-sm text-muted hover:text-accent">&larr; All roses</Link>
+      <AllRosesLink />
       <h1 className="mt-3 font-serif text-3xl font-semibold tracking-tight">{breeder.name}</h1>
       <p className="mt-1 text-muted">{country && <>{country} &middot; </>}{list.length} {list.length === 1 ? "rose" : "roses"} in the catalogue</p>
       <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

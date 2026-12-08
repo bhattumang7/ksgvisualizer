@@ -6,6 +6,7 @@ import { loadDataset } from "@/lib/data";
 import { loadHmfDetails } from "@/lib/hmf-store";
 import { hmfKey } from "@/lib/hmf";
 import { loadStoredPhotos } from "@/lib/photos";
+import { AllRosesLink } from "@/components/AllRosesLink";
 import { HmfGallery } from "@/components/HmfGallery";
 
 const all = () => {
@@ -49,7 +50,7 @@ export default async function RosePage({ params }: Readonly<PageProps<"/rose/[id
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-6">
-      <Link href="/" className="text-sm text-muted hover:text-accent">&larr; All roses</Link>
+      <AllRosesLink />
       <h1 className="mt-3 font-serif text-3xl font-semibold tracking-tight sm:text-4xl">
         {rose.canonical_name}
         {rose.is_new && <span className="ml-3 rounded bg-accent px-2 py-0.5 align-middle font-sans text-xs font-medium text-accent-fg">NEW</span>}

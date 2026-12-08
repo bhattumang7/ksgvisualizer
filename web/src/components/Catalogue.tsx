@@ -2,12 +2,13 @@
 
 import { useEffect, useMemo, useState } from "react";
 import {
-  parseAsArrayOf, parseAsBoolean, parseAsInteger, parseAsString, parseAsStringLiteral, useQueryStates,
+  createSerializer, parseAsArrayOf, parseAsBoolean, parseAsInteger, parseAsString, parseAsStringLiteral, useQueryStates,
 } from "nuqs";
 import {
   SORTS, applyFilters, buildSearch, facetCounts, paginate, sortRoses,
   type CatalogueRose, type FacetKey, type Filters, type Sort,
 } from "@/lib/catalogue";
+import { saveScroll, saveSearch, takeRestore } from "@/lib/return-state";
 import { COLOUR_GROUPS, ROSE_CLASSES, type Breeder } from "@/lib/schema";
 import { FilterPanel, type Option } from "./FilterPanel";
 import { RoseCard } from "./RoseCard";
@@ -43,6 +44,8 @@ const params = {
   size: parseAsInteger,
 };
 
+const serialize = createSerializer(params);
+
 const PAGE_SIZES = [12, 24, 48, 96];
 
 // Filter field -> URL key.
@@ -77,6 +80,12 @@ export function Catalogue({ roses, breeders, pageSize: defaultSize }: Readonly<{
   const sizeOptions = useMemo(() => pageSizeOptions(defaultSize), [defaultSize]);
   const pageSize = resolvePageSize(p.size, sizeOptions, defaultSize);
   const page = paginate(results, p.page, pageSize);
+
+  useEffect(() => saveSearch(serialize(p)), [p]);
+  useEffect(() => {
+    const y = takeRestore();
+    if (y !== null) window.scrollTo({ top: y, behavior: "instant" });
+  }, []);
 
   // Out-of-range page numbers in a shared URL snap back to the last page.
   useEffect(() => {
@@ -250,7 +259,7 @@ export function Catalogue({ roses, breeders, pageSize: defaultSize }: Readonly<{
           ) : (
             <ul className={`mt-4 grid gap-3 ${list ? "" : "grid-cols-1 sm:grid-cols-2 xl:grid-cols-3"}`}>
               {page.items.map((r) => (
-                <li key={r.id}><RoseCard rose={r} list={list} /></li>
+                <li key={r.id} onClickCapture={saveScroll}><RoseCard rose={r} list={list} /></li>
               ))}
             </ul>
           )}
