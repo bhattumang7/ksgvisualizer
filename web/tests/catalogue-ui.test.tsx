@@ -196,6 +196,18 @@ describe("Catalogue", () => {
     await urlIs(url, "");
   });
 
+  it("offers the new varieties as their own category", async () => {
+    const url = setup();
+    const toggle = screen.getByRole("button", { name: /^New varieties \(\d+\)$/ });
+    fireEvent.click(toggle);
+    await urlIs(url, "?new=true");
+    expect(toggle.getAttribute("aria-pressed")).toBe("true");
+    fireEvent.click(toggle);
+    await urlIs(url, "");
+    fireEvent.click(screen.getAllByRole("button", { name: "Show only new varieties" })[0]);
+    await urlIs(url, "?new=true");
+  });
+
   it("shows an empty state that clears all filters", async () => {
     const url = setup("?q=zzzzqqq");
     expect(screen.getByText("No roses match these filters.")).toBeTruthy();

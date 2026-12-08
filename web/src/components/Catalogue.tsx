@@ -114,6 +114,8 @@ export function Catalogue({ roses, breeders, pageSize: defaultSize }: Readonly<{
   // Roses we couldn't map, within the other filters: shown as its own category above the results.
   const unmapped = applyFilters(roses, index, { ...filters, hmf: "unmatched" }).length;
 
+  const newCount = applyFilters(roses, index, { ...filters, isNew: true }).length;
+
   const change = (patch: Partial<Filters>) => {
     const next: Record<string, unknown> = { page: null };
     for (const [field, value] of Object.entries(patch)) {
@@ -149,6 +151,11 @@ export function Catalogue({ roses, breeders, pageSize: defaultSize }: Readonly<{
       document.body.style.overflow = "";
     };
   }, [sheetOpen]);
+
+  const showNew = () => {
+    change({ isNew: true });
+    window.scrollTo({ top: 0 });
+  };
 
   const panel = <FilterPanel filters={filters} options={options} onChange={change} />;
   const list = p.view === "list";
@@ -223,16 +230,29 @@ export function Catalogue({ roses, breeders, pageSize: defaultSize }: Readonly<{
             </div>
           </div>
 
-          {(unmapped > 0 || filters.hmf === "unmatched") && (
-            <button
-              type="button"
-              aria-pressed={filters.hmf === "unmatched"}
-              onClick={() => change({ hmf: filters.hmf === "unmatched" ? "all" : "unmatched" })}
-              className={`mt-3 rounded-lg border border-dashed px-3 py-2 text-left text-sm ${filters.hmf === "unmatched" ? "border-accent bg-accent-soft text-accent" : "border-border bg-card"}`}
-            >
-              Not mapped to HelpMeFind ({unmapped})
-            </button>
-          )}
+          <div className="mt-3 flex flex-wrap gap-2 empty:hidden">
+            {(newCount > 0 || filters.isNew) && (
+              <button
+                type="button"
+                aria-pressed={filters.isNew}
+                onClick={() => change({ isNew: !filters.isNew })}
+                className={`rounded-lg border px-3 py-2 text-left text-sm font-medium ${filters.isNew ? "border-accent bg-accent text-accent-fg" : "border-accent bg-card text-accent"}`}
+              >
+                New varieties ({newCount})
+              </button>
+            )}
+
+            {(unmapped > 0 || filters.hmf === "unmatched") && (
+              <button
+                type="button"
+                aria-pressed={filters.hmf === "unmatched"}
+                onClick={() => change({ hmf: filters.hmf === "unmatched" ? "all" : "unmatched" })}
+                className={`rounded-lg border border-dashed px-3 py-2 text-left text-sm ${filters.hmf === "unmatched" ? "border-accent bg-accent-soft text-accent" : "border-border bg-card"}`}
+              >
+                Not mapped to HelpMeFind ({unmapped})
+              </button>
+            )}
+          </div>
 
           {chips.length > 0 && (
             <ul className="mt-3 flex flex-wrap gap-2">
@@ -259,7 +279,7 @@ export function Catalogue({ roses, breeders, pageSize: defaultSize }: Readonly<{
           ) : (
             <ul className={`mt-4 grid gap-3 ${list ? "" : "grid-cols-1 sm:grid-cols-2 xl:grid-cols-3"}`}>
               {page.items.map((r) => (
-                <li key={r.id} onClickCapture={saveScroll}><RoseCard rose={r} list={list} /></li>
+                <li key={r.id} onClickCapture={saveScroll}><RoseCard rose={r} list={list} onNew={showNew} /></li>
               ))}
             </ul>
           )}

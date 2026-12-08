@@ -73,6 +73,15 @@ describe("RoseCard", () => {
     expect(screen.queryByText("Not mapped")).toBeNull();
   });
 
+  it("filters to new varieties from the badge without opening the rose", () => {
+    const onNew = vi.fn();
+    render(<RoseCard rose={{ ...rose, is_new: true }} onNew={onNew} />);
+    const click = new MouseEvent("click", { bubbles: true, cancelable: true });
+    screen.getByRole("button", { name: "Show only new varieties" }).dispatchEvent(click);
+    expect(onNew).toHaveBeenCalledOnce();
+    expect(click.defaultPrevented).toBe(true);
+  });
+
   it("renders a grid card with meta, awards and price", () => {
     render(<RoseCard rose={{ ...rose, is_new: true, awards: [{ name: "AARS", year: 2004 }] }} />);
     expect(screen.getByRole("link").getAttribute("href")).toBe("/rose/about-face");

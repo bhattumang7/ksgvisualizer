@@ -56,7 +56,11 @@ export default async function RosePage({ params }: Readonly<PageProps<"/rose/[id
       <AllRosesLink />
       <h1 className="mt-3 font-serif text-3xl font-semibold tracking-tight sm:text-4xl">
         {rose.canonical_name}
-        {rose.is_new && <span className="ml-3 rounded bg-accent px-2 py-0.5 align-middle font-sans text-xs font-medium text-accent-fg">NEW</span>}
+        {rose.is_new && (
+          <Link href="/?new=true" aria-label="Show only new varieties" className="ml-3 rounded bg-accent px-2 py-1 align-middle font-sans text-xs font-medium text-accent-fg hover:underline">
+            NEW
+          </Link>
+        )}
       </h1>
       <p className="mt-1 text-muted">{rose.ksg_name !== rose.canonical_name.toUpperCase() && <>Listed by KSG as {rose.ksg_name}. </>}</p>
 
